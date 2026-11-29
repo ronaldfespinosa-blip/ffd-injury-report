@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 12,
  "rank_source": "Doc's Top 200",
- "generated": "2026-11-28T23:38:40Z",
+ "generated": "2026-11-29T07:18:59Z",
  "week_complete": false,
  "next_week": 12,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -135,7 +135,7 @@
     }
    ],
    "back": "Out Week 12",
-   "pickup": "Efton Chism III",
+   "pickup": "",
    "rank": 66,
    "dyn_rank": null,
    "source_date": "2026-11-27",
@@ -605,7 +605,7 @@
     }
    ],
    "back": "Game-time call",
-   "pickup": "Mitchell Tinsley",
+   "pickup": "Colbie Young",
    "rank": 24,
    "dyn_rank": null,
    "source_date": "2026-11-27",
@@ -782,39 +782,6 @@
    "changed": "2026-11-27T07:09-05:00"
   },
   {
-   "name": "Tetairoa McMillan",
-   "pos": "WR",
-   "team": "CAR",
-   "status": "Practicing",
-   "condition": "Fair",
-   "injury": "Foot",
-   "practice": "Limited Participation in Practice",
-   "practice_code": "LP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "DNP"
-    },
-    {
-     "d": "Fri",
-     "s": "LP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Brycen Tremayne",
-   "rank": 30,
-   "dyn_rank": null,
-   "source_date": "2026-11-27",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20132 games",
-   "reinjury": "Moderate",
-   "note": "Mild midfoot sprains cost NFL players about 3 days; moderate ones about 5 weeks.",
-   "evidence": "study",
-   "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
-   "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
-   "changed": "2026-11-28T10:27-05:00"
-  },
-  {
    "name": "Christian Watson",
    "pos": "WR",
    "team": "GB",
@@ -862,72 +829,6 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
-   "changed": "2026-11-27T07:09-05:00"
-  },
-  {
-   "name": "Baker Mayfield",
-   "pos": "QB",
-   "team": "TB",
-   "status": "Practicing",
-   "condition": "Good",
-   "injury": "Foot",
-   "practice": "Full Participation in Practice",
-   "practice_code": "FP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "FP"
-    },
-    {
-     "d": "Fri",
-     "s": "FP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Jalon Daniels",
-   "rank": 167,
-   "dyn_rank": null,
-   "source_date": "2026-11-27",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20132 games",
-   "reinjury": "Moderate",
-   "note": "Mild midfoot sprains cost NFL players about 3 days; moderate ones about 5 weeks.",
-   "evidence": "study",
-   "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
-   "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
-   "changed": "2026-11-27T07:09-05:00"
-  },
-  {
-   "name": "Bryce Young",
-   "pos": "QB",
-   "team": "CAR",
-   "status": "Practicing",
-   "condition": "Good",
-   "injury": "Foot",
-   "practice": "Full Participation in Practice",
-   "practice_code": "FP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "FP"
-    },
-    {
-     "d": "Fri",
-     "s": "FP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Kenny Pickett",
-   "rank": 189,
-   "dyn_rank": null,
-   "source_date": "2026-11-27",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20132 games",
-   "reinjury": "Moderate",
-   "note": "Mild midfoot sprains cost NFL players about 3 days; moderate ones about 5 weeks.",
-   "evidence": "study",
-   "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
-   "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
    "changed": "2026-11-27T07:09-05:00"
   },
   {
@@ -1067,6 +968,43 @@
    "source_url": "",
    "game_played": true,
    "changed": "2026-11-25T03:25-05:00"
+  },
+  {
+   "name": "Tetairoa McMillan",
+   "pos": "WR",
+   "team": "CAR",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Foot",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "DNP"
+    },
+    {
+     "d": "Fri",
+     "s": "LP"
+    },
+    {
+     "d": "Sat",
+     "s": "LP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 30,
+   "dyn_rank": null,
+   "source_date": "2026-11-28",
+   "source_label": "Saturday\u2019s final Week 12 report",
+   "typical": "\u2014",
+   "reinjury": "Moderate",
+   "note": "Mild midfoot sprains cost NFL players about 3 days; moderate ones about 5 weeks.",
+   "evidence": "study",
+   "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
+   "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "changed": "2026-11-29T02:18-05:00"
   },
   {
    "name": "Rashee Rice",
@@ -1777,6 +1715,43 @@
    "changed": "2026-11-28T10:27-05:00"
   },
   {
+   "name": "Baker Mayfield",
+   "pos": "QB",
+   "team": "TB",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Foot",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "FP"
+    },
+    {
+     "d": "Fri",
+     "s": "FP"
+    },
+    {
+     "d": "Sat",
+     "s": "FP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 167,
+   "dyn_rank": null,
+   "source_date": "2026-11-28",
+   "source_label": "Saturday\u2019s final Week 12 report",
+   "typical": "\u2014",
+   "reinjury": "Moderate",
+   "note": "Mild midfoot sprains cost NFL players about 3 days; moderate ones about 5 weeks.",
+   "evidence": "study",
+   "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
+   "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "changed": "2026-11-29T02:18-05:00"
+  },
+  {
    "name": "Pat Bryant",
    "pos": "WR",
    "team": "DEN",
@@ -1883,6 +1858,43 @@
    "source": "",
    "source_url": "",
    "changed": "2026-11-28T10:27-05:00"
+  },
+  {
+   "name": "Bryce Young",
+   "pos": "QB",
+   "team": "CAR",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Foot",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "FP"
+    },
+    {
+     "d": "Fri",
+     "s": "FP"
+    },
+    {
+     "d": "Sat",
+     "s": "FP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 189,
+   "dyn_rank": null,
+   "source_date": "2026-11-28",
+   "source_label": "Saturday\u2019s final Week 12 report",
+   "typical": "\u2014",
+   "reinjury": "Moderate",
+   "note": "Mild midfoot sprains cost NFL players about 3 days; moderate ones about 5 weeks.",
+   "evidence": "study",
+   "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
+   "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "changed": "2026-11-29T02:18-05:00"
   },
   {
    "name": "Tanner McKee",
@@ -2116,6 +2128,10 @@
     {
      "d": "Fri",
      "s": "FP"
+    },
+    {
+     "d": "Sat",
+     "s": "FP"
     }
    ],
    "back": "Eligible Week 7",
@@ -2220,6 +2236,10 @@
     },
     {
      "d": "Fri",
+     "s": "LP"
+    },
+    {
+     "d": "Sat",
      "s": "LP"
     }
    ],
@@ -2724,6 +2744,45 @@
   }
  ],
  "recent_changes": [
+  {
+   "at": "2026-11-29T02:18-05:00",
+   "name": "Tetairoa McMillan",
+   "team": "CAR",
+   "pos": "WR",
+   "rank": 30,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Foot",
+   "news": false,
+   "week": 12
+  },
+  {
+   "at": "2026-11-29T02:18-05:00",
+   "name": "Baker Mayfield",
+   "team": "TB",
+   "pos": "QB",
+   "rank": 167,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Foot",
+   "news": false,
+   "week": 12
+  },
+  {
+   "at": "2026-11-29T02:18-05:00",
+   "name": "Bryce Young",
+   "team": "CAR",
+   "pos": "QB",
+   "rank": 189,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Foot",
+   "news": false,
+   "week": 12
+  },
   {
    "at": "2026-11-28T10:27-05:00",
    "name": "Jaxon Smith-Njigba",
@@ -3723,45 +3782,6 @@
    "from": "Practicing",
    "to": "Cleared",
    "injury": "Shin",
-   "news": false,
-   "week": 12
-  },
-  {
-   "at": "2026-11-26T11:49-05:00",
-   "name": "Kayshon Boutte",
-   "team": "HOU",
-   "pos": "WR",
-   "rank": 130,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Hip",
-   "news": false,
-   "week": 12
-  },
-  {
-   "at": "2026-11-26T11:49-05:00",
-   "name": "Kyler Murray",
-   "team": "MIN",
-   "pos": "QB",
-   "rank": 143,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Hamstring",
-   "news": false,
-   "week": 12
-  },
-  {
-   "at": "2026-11-26T11:49-05:00",
-   "name": "Pat Bryant",
-   "team": "DEN",
-   "pos": "WR",
-   "rank": 174,
-   "kind": "status",
-   "from": "Practicing",
-   "to": "Cleared",
-   "injury": "Ankle",
    "news": false,
    "week": 12
   }

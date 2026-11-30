@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 12,
  "rank_source": "Doc's Top 200",
- "generated": "2026-11-30T00:06:36Z",
+ "generated": "2026-11-30T08:10:08Z",
  "week_complete": false,
  "next_week": 12,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -64,7 +64,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Chris Rodriguez Jr.",
    "rank": 44,
    "dyn_rank": null,
@@ -76,6 +76,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -97,7 +98,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Josh Cameron",
    "rank": 53,
    "dyn_rank": null,
@@ -109,43 +110,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
-   "changed": "2026-11-28T10:27-05:00"
-  },
-  {
-   "name": "A.J. Brown",
-   "pos": "WR",
-   "team": "NE",
-   "status": "Out",
-   "condition": "Critical",
-   "injury": "Hamstring",
-   "practice": "Did Not Participate In Practice",
-   "practice_code": "DNP",
-   "trail": [
-    {
-     "d": "Wed",
-     "s": "DNP"
-    },
-    {
-     "d": "Thu",
-     "s": "DNP"
-    },
-    {
-     "d": "Fri",
-     "s": "DNP"
-    }
-   ],
-   "back": "Out Week 12",
-   "pickup": "",
-   "rank": 66,
-   "dyn_rank": null,
-   "source_date": "2026-11-27",
-   "source_label": "Friday\u2019s final Week 12 report",
-   "typical": "1\u20133 games",
-   "reinjury": "High",
-   "note": "About a third of NFL hamstring strains recur, and players who come back within two weeks carry the highest re-injury risk.",
-   "evidence": "study",
-   "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -171,7 +136,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "",
    "rank": 71,
    "dyn_rank": null,
@@ -183,6 +148,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -208,7 +174,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "DJ Uiagalelei",
    "rank": 78,
    "dyn_rank": null,
@@ -220,6 +186,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -245,7 +212,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Myles Price",
    "rank": 83,
    "dyn_rank": null,
@@ -257,6 +224,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -282,7 +250,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Mac Jones",
    "rank": 90,
    "dyn_rank": null,
@@ -294,6 +262,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -319,7 +288,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Kimani Vidal",
    "rank": 122,
    "dyn_rank": null,
@@ -331,6 +300,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -356,7 +326,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Noah Fant",
    "rank": 125,
    "dyn_rank": null,
@@ -368,6 +338,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -393,7 +364,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Nikko Remigio",
    "rank": 130,
    "dyn_rank": null,
@@ -405,6 +376,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -430,7 +402,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "DJ Giddens",
    "rank": 175,
    "dyn_rank": null,
@@ -442,6 +414,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -501,7 +474,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "Malik McClain",
    "rank": 193,
    "dyn_rank": null,
@@ -513,6 +486,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -538,7 +512,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 12",
+   "back": "Missed Week 12. Week 13 status TBD",
    "pickup": "",
    "rank": 198,
    "dyn_rank": null,
@@ -550,6 +524,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -575,7 +550,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 12 game played. Week 13 status TBD",
    "pickup": "Michael Mayer",
    "rank": 17,
    "dyn_rank": null,
@@ -587,6 +562,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -604,7 +580,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 12 game played. Week 13 status TBD",
    "pickup": "Colbie Young",
    "rank": 24,
    "dyn_rank": null,
@@ -616,6 +592,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -641,7 +618,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 12 game played. Week 13 status TBD",
    "pickup": "Jordan Watkins",
    "rank": 59,
    "dyn_rank": null,
@@ -653,6 +630,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -742,7 +720,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 12 game played. Week 13 status TBD",
    "pickup": "Malachi Corley",
    "rank": 128,
    "dyn_rank": null,
@@ -754,6 +732,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -854,7 +833,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 5,
    "dyn_rank": null,
@@ -866,6 +845,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -891,7 +871,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 11,
    "dyn_rank": null,
@@ -903,6 +883,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1063,7 +1044,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 34,
    "dyn_rank": null,
@@ -1075,6 +1056,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1134,7 +1116,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 52,
    "dyn_rank": null,
@@ -1146,6 +1128,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1171,7 +1154,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 56,
    "dyn_rank": null,
@@ -1183,6 +1166,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1242,7 +1226,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 74,
    "dyn_rank": null,
@@ -1254,6 +1238,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1313,7 +1298,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 79,
    "dyn_rank": null,
@@ -1325,6 +1310,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1350,7 +1336,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 87,
    "dyn_rank": null,
@@ -1362,6 +1348,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1387,7 +1374,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 91,
    "dyn_rank": null,
@@ -1399,6 +1386,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1424,7 +1412,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 98,
    "dyn_rank": null,
@@ -1436,6 +1424,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1461,7 +1450,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 99,
    "dyn_rank": null,
@@ -1473,6 +1462,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1524,7 +1514,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 106,
    "dyn_rank": null,
@@ -1536,6 +1526,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1561,7 +1552,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 116,
    "dyn_rank": null,
@@ -1573,6 +1564,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1700,7 +1692,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 143,
    "dyn_rank": null,
@@ -1712,6 +1704,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1808,7 +1801,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 178,
    "dyn_rank": null,
@@ -1820,6 +1813,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1845,7 +1839,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 12",
    "pickup": "",
    "rank": 185,
    "dyn_rank": null,
@@ -1857,6 +1851,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-11-28T10:27-05:00"
   },
   {
@@ -1929,6 +1924,43 @@
    "source_url": "",
    "game_played": true,
    "changed": "2026-11-26T11:49-05:00"
+  },
+  {
+   "name": "A.J. Brown",
+   "pos": "WR",
+   "team": "NE",
+   "status": "IR",
+   "condition": "Critical",
+   "injury": "Hamstring",
+   "practice": "",
+   "practice_code": "",
+   "trail": [
+    {
+     "d": "Wed",
+     "s": "DNP"
+    },
+    {
+     "d": "Thu",
+     "s": "DNP"
+    },
+    {
+     "d": "Fri",
+     "s": "DNP"
+    }
+   ],
+   "back": "Eligible Week 16",
+   "pickup": "",
+   "rank": 66,
+   "dyn_rank": 64,
+   "source_date": null,
+   "source_label": "",
+   "typical": "IR: 4+ games",
+   "reinjury": "High",
+   "note": "He's on IR, so he's out at least four games. That's longer than a typical hamstring injury, so expect more than the routine version. Routine case: About a third of NFL hamstring strains recur, and players who come back within two weeks carry the highest re-injury risk.",
+   "evidence": "study",
+   "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "changed": "2026-11-30T03:10-05:00"
   },
   {
    "name": "Wan'Dale Robinson",
@@ -2744,6 +2776,19 @@
   }
  ],
  "recent_changes": [
+  {
+   "at": "2026-11-30T03:10-05:00",
+   "name": "A.J. Brown",
+   "team": "NE",
+   "pos": "WR",
+   "rank": 66,
+   "kind": "status",
+   "from": "Out",
+   "to": "IR",
+   "injury": "Hamstring",
+   "news": false,
+   "week": 12
+  },
   {
    "at": "2026-11-29T02:18-05:00",
    "name": "Tetairoa McMillan",
@@ -3769,19 +3814,6 @@
    "from": null,
    "to": "Practicing",
    "injury": "Quadricep",
-   "news": false,
-   "week": 12
-  },
-  {
-   "at": "2026-11-26T11:49-05:00",
-   "name": "Dallas Goedert",
-   "team": "PHI",
-   "pos": "TE",
-   "rank": 129,
-   "kind": "status",
-   "from": "Practicing",
-   "to": "Cleared",
-   "injury": "Shin",
    "news": false,
    "week": 12
   }

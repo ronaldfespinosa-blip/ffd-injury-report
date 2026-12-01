@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-11-30T17:28",
+ "fetched_et": "2026-12-01T10:59",
  "players": [
   {
    "id": "",
@@ -650,6 +650,24 @@
    "part": "Hamstring"
   },
   {
+   "id": "",
+   "sleeper_id": "13415",
+   "name": "Haynes King",
+   "pos": "QB",
+   "team": "CAR",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "00-0035282",
+   "sleeper_id": "6185",
+   "name": "Easton Stick",
+   "pos": "QB",
+   "team": "TB",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
    "id": "00-0034611",
    "sleeper_id": "5288",
    "name": "Donnie Ernsberger",
@@ -810,6 +828,15 @@
    "team": "NYG",
    "status": "IR",
    "part": "Knee - Meniscus"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13670",
+   "name": "Harrison Wallace III",
+   "pos": "WR",
+   "team": "ARI",
+   "status": "Questionable",
+   "part": "Quadriceps"
   },
   {
    "id": "",
@@ -1011,15 +1038,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "7531",
-   "name": "Feleipe Franks",
-   "pos": "TE",
-   "team": "CAR",
-   "status": "Questionable",
-   "part": "Wrist"
-  },
-  {
-   "id": "",
    "sleeper_id": "12480",
    "name": "Moliki Matavao",
    "pos": "TE",
@@ -1152,6 +1170,15 @@
    "team": "NYJ",
    "status": "Out",
    "part": "Ankle"
+  },
+  {
+   "id": "",
+   "sleeper_id": "7567",
+   "name": "Kenny Gainwell",
+   "pos": "RB",
+   "team": "TB",
+   "status": "Questionable",
+   "part": "Shoulder"
   },
   {
    "id": "",
@@ -1314,6 +1341,15 @@
    "team": "BUF",
    "status": "IR",
    "part": "Hamstring"
+  },
+  {
+   "id": "",
+   "sleeper_id": "8150",
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "team": "LAR",
+   "status": "Questionable",
+   "part": "Toe"
   },
   {
    "id": "",
@@ -1701,15 +1737,6 @@
    "team": "NO",
    "status": "Out",
    "part": "Hamstring"
-  },
-  {
-   "id": "",
-   "sleeper_id": "12485",
-   "name": "Tez Johnson",
-   "pos": "WR",
-   "team": "TB",
-   "status": "Questionable",
-   "part": "Illness"
   },
   {
    "id": "",

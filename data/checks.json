@@ -2,6 +2,34 @@
  "week": 13,
  "checks": [
   {
+   "name": "Isiah Pacheco",
+   "team": "DET",
+   "check": "ir_longer_than_typical",
+   "detail": "Back usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Romeo Doubs",
+   "team": "NE",
+   "check": "ir_longer_than_typical",
+   "detail": "Shoulder usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "check": "ir_longer_than_typical",
+   "detail": "Hamstring usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Tank Bigsby",
+   "team": "PHI",
+   "check": "ir_longer_than_typical",
+   "detail": "Abdomen usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Davante Adams",
    "team": "LA",
    "check": "non_injury",
@@ -37,6 +65,13 @@
    "action": "hand correction applied"
   },
   {
+   "name": "Kenny Gainwell",
+   "team": "TB",
+   "check": "ir_longer_than_typical",
+   "detail": "Hip usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Malik Davis",
    "team": "DAL",
    "check": "ir_longer_than_typical",
@@ -51,24 +86,10 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "Romeo Doubs",
-   "team": "NE",
-   "check": "ir_longer_than_typical",
-   "detail": "Shoulder usually 0\u20132 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "Dontayvion Wicks",
    "team": "PHI",
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Tank Bigsby",
-   "team": "PHI",
-   "check": "ir_longer_than_typical",
-   "detail": "Abdomen usually 0\u20132 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {

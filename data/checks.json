@@ -44,13 +44,6 @@
    "action": "no recovery note or re-injury risk"
   },
   {
-   "name": "Deshaun Watson",
-   "team": "CLE",
-   "check": "ir_longer_than_typical",
-   "detail": "Concussion usually 0\u20132 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "Terry McLaurin",
    "team": "WAS",
    "check": "ir_longer_than_typical",

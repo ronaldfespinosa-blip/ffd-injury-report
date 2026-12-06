@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 13,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-06T02:18:43Z",
+ "generated": "2026-12-06T11:47:22Z",
  "week_complete": false,
  "next_week": 13,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -156,6 +156,39 @@
    "changed": "2026-12-05T06:51-05:00"
   },
   {
+   "name": "Jadarian Price",
+   "pos": "RB",
+   "team": "SEA",
+   "status": "Out",
+   "condition": "Critical",
+   "injury": "Knee",
+   "practice": "Did Not Participate In Practice",
+   "practice_code": "DNP",
+   "trail": [
+    {
+     "d": "Fri",
+     "s": "DNP"
+    },
+    {
+     "d": "Sat",
+     "s": "DNP"
+    }
+   ],
+   "back": "Out Week 13",
+   "pickup": "",
+   "rank": 62,
+   "dyn_rank": null,
+   "source_date": "2026-12-05",
+   "source_label": "Saturday\u2019s final Week 13 report",
+   "typical": "1\u20133 games",
+   "reinjury": "Moderate",
+   "note": "'Knee' covers everything from a bruise to a torn ligament. Most MCL sprains cost 2-6 weeks; ACL tears go straight to IR.",
+   "evidence": "study",
+   "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
+   "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "changed": "2026-12-06T06:47-05:00"
+  },
+  {
    "name": "Drake Maye",
    "pos": "QB",
    "team": "NE",
@@ -253,7 +286,7 @@
     }
    ],
    "back": "Out Week 13",
-   "pickup": "",
+   "pickup": "Josh Kelly",
    "rank": 131,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -413,6 +446,43 @@
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
    "changed": "2026-12-05T06:51-05:00"
+  },
+  {
+   "name": "Jake Ferguson",
+   "pos": "TE",
+   "team": "DAL",
+   "status": "Out",
+   "condition": "Critical",
+   "injury": "Knee",
+   "practice": "Did Not Participate In Practice",
+   "practice_code": "DNP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "DNP"
+    },
+    {
+     "d": "Fri",
+     "s": "DNP"
+    },
+    {
+     "d": "Sat",
+     "s": "DNP"
+    }
+   ],
+   "back": "Out Week 13",
+   "pickup": "Brevyn Spann-Ford",
+   "rank": 188,
+   "dyn_rank": null,
+   "source_date": "2026-12-05",
+   "source_label": "Saturday\u2019s final Week 13 report",
+   "typical": "1\u20133 games",
+   "reinjury": "Moderate",
+   "note": "'Knee' covers everything from a bruise to a torn ligament. Most MCL sprains cost 2-6 weeks; ACL tears go straight to IR.",
+   "evidence": "study",
+   "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
+   "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "changed": "2026-12-06T06:47-05:00"
   },
   {
    "name": "Luke McCaffrey",
@@ -736,43 +806,6 @@
    "back": "Game-time call",
    "pickup": "DJ Uiagalelei",
    "rank": 79,
-   "dyn_rank": null,
-   "source_date": "2026-12-04",
-   "source_label": "Friday\u2019s final Week 13 report",
-   "typical": "0\u20132 games",
-   "reinjury": "Low",
-   "note": "NFL players missed a median of 9 days after a concussion. 59% missed at least one game, and only 38% concussed on a Sunday played the next Sunday.",
-   "evidence": "study",
-   "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
-   "changed": "2026-12-05T06:51-05:00"
-  },
-  {
-   "name": "Harold Fannin Jr.",
-   "pos": "TE",
-   "team": "CLE",
-   "status": "Questionable",
-   "condition": "Fair",
-   "injury": "Concussion",
-   "practice": "Limited Participation in Practice",
-   "practice_code": "LP",
-   "trail": [
-    {
-     "d": "Wed",
-     "s": "DNP"
-    },
-    {
-     "d": "Thu",
-     "s": "LP"
-    },
-    {
-     "d": "Fri",
-     "s": "LP"
-    }
-   ],
-   "back": "Game-time call",
-   "pickup": "Blake Whiteheart",
-   "rank": 80,
    "dyn_rank": null,
    "source_date": "2026-12-04",
    "source_label": "Friday\u2019s final Week 13 report",
@@ -1139,97 +1172,6 @@
    "changed": "2026-12-05T06:51-05:00"
   },
   {
-   "name": "Jadarian Price",
-   "pos": "RB",
-   "team": "SEA",
-   "status": "Practicing",
-   "condition": "Serious",
-   "injury": "Knee",
-   "practice": "Did Not Participate In Practice",
-   "practice_code": "DNP",
-   "trail": [
-    {
-     "d": "Fri",
-     "s": "DNP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Emanuel Wilson",
-   "rank": 62,
-   "dyn_rank": null,
-   "source_date": "2026-12-04",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20133 games",
-   "reinjury": "Moderate",
-   "note": "'Knee' covers everything from a bruise to a torn ligament. Most MCL sprains cost 2-6 weeks; ACL tears go straight to IR.",
-   "evidence": "study",
-   "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
-   "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
-   "changed": "2026-12-05T06:51-05:00"
-  },
-  {
-   "name": "Zach Charbonnet",
-   "pos": "RB",
-   "team": "SEA",
-   "status": "Practicing",
-   "condition": "Good",
-   "injury": "Shoulder",
-   "practice": "Full Participation in Practice",
-   "practice_code": "FP",
-   "trail": [
-    {
-     "d": "Fri",
-     "s": "FP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Jadarian Price",
-   "rank": 132,
-   "dyn_rank": null,
-   "source_date": "2026-12-04",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20132 games",
-   "reinjury": "Moderate",
-   "note": "AC sprains are often played through with padding. Dislocations tend to recur.",
-   "evidence": "estimate",
-   "source": "",
-   "source_url": "",
-   "changed": "2026-12-05T06:51-05:00"
-  },
-  {
-   "name": "Jake Ferguson",
-   "pos": "TE",
-   "team": "DAL",
-   "status": "Practicing",
-   "condition": "Serious",
-   "injury": "Knee",
-   "practice": "Did Not Participate In Practice",
-   "practice_code": "DNP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "DNP"
-    },
-    {
-     "d": "Fri",
-     "s": "DNP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Brevyn Spann-Ford",
-   "rank": 188,
-   "dyn_rank": null,
-   "source_date": "2026-12-04",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20133 games",
-   "reinjury": "Moderate",
-   "note": "'Knee' covers everything from a bruise to a torn ligament. Most MCL sprains cost 2-6 weeks; ACL tears go straight to IR.",
-   "evidence": "study",
-   "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
-   "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
-   "changed": "2026-12-04T04:38-05:00"
-  },
-  {
    "name": "James Cook",
    "pos": "RB",
    "team": "BUF",
@@ -1507,6 +1449,43 @@
    "source": "",
    "source_url": "",
    "changed": "2026-12-05T06:51-05:00"
+  },
+  {
+   "name": "Harold Fannin Jr.",
+   "pos": "TE",
+   "team": "CLE",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Concussion",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Wed",
+     "s": "DNP"
+    },
+    {
+     "d": "Thu",
+     "s": "LP"
+    },
+    {
+     "d": "Fri",
+     "s": "LP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 80,
+   "dyn_rank": null,
+   "source_date": "2026-12-04",
+   "source_label": "Friday\u2019s final Week 13 report",
+   "typical": "\u2014",
+   "reinjury": "Low",
+   "note": "NFL players missed a median of 9 days after a concussion. 59% missed at least one game, and only 38% concussed on a Sunday played the next Sunday.",
+   "evidence": "study",
+   "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "changed": "2026-12-06T06:47-05:00"
   },
   {
    "name": "C.J. Stroud",
@@ -1942,6 +1921,39 @@
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
    "changed": "2026-12-05T06:51-05:00"
+  },
+  {
+   "name": "Zach Charbonnet",
+   "pos": "RB",
+   "team": "SEA",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Shoulder",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
+   "trail": [
+    {
+     "d": "Fri",
+     "s": "FP"
+    },
+    {
+     "d": "Sat",
+     "s": "FP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 132,
+   "dyn_rank": null,
+   "source_date": "2026-12-05",
+   "source_label": "Saturday\u2019s final Week 13 report",
+   "typical": "\u2014",
+   "reinjury": "Moderate",
+   "note": "AC sprains are often played through with padding. Dislocations tend to recur.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-06T06:47-05:00"
   },
   {
    "name": "Jonathon Brooks",
@@ -2975,6 +2987,58 @@
  ],
  "recent_changes": [
   {
+   "at": "2026-12-06T06:47-05:00",
+   "name": "Jadarian Price",
+   "team": "SEA",
+   "pos": "RB",
+   "rank": 62,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Out",
+   "injury": "Knee",
+   "news": false,
+   "week": 13
+  },
+  {
+   "at": "2026-12-06T06:47-05:00",
+   "name": "Harold Fannin Jr.",
+   "team": "CLE",
+   "pos": "TE",
+   "rank": 80,
+   "kind": "status",
+   "from": "Questionable",
+   "to": "Cleared",
+   "injury": "Concussion",
+   "news": false,
+   "week": 13
+  },
+  {
+   "at": "2026-12-06T06:47-05:00",
+   "name": "Zach Charbonnet",
+   "team": "SEA",
+   "pos": "RB",
+   "rank": 132,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Shoulder",
+   "news": false,
+   "week": 13
+  },
+  {
+   "at": "2026-12-06T06:47-05:00",
+   "name": "Jake Ferguson",
+   "team": "DAL",
+   "pos": "TE",
+   "rank": 188,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Out",
+   "injury": "Knee",
+   "news": false,
+   "week": 13
+  },
+  {
    "at": "2026-12-05T06:51-05:00",
    "name": "James Cook",
    "team": "BUF",
@@ -3959,58 +4023,6 @@
    "from": null,
    "to": "Practicing",
    "injury": "Achilles",
-   "news": false,
-   "week": 13
-  },
-  {
-   "at": "2026-12-03T12:15-05:00",
-   "name": "David Montgomery",
-   "team": "HOU",
-   "pos": "RB",
-   "rank": 65,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Foot",
-   "news": false,
-   "week": 13
-  },
-  {
-   "at": "2026-12-03T12:15-05:00",
-   "name": "Drake Maye",
-   "team": "NE",
-   "pos": "QB",
-   "rank": 72,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Fibula",
-   "news": false,
-   "week": 13
-  },
-  {
-   "at": "2026-12-03T12:15-05:00",
-   "name": "Justin Herbert",
-   "team": "LAC",
-   "pos": "QB",
-   "rank": 79,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Concussion",
-   "news": false,
-   "week": 13
-  },
-  {
-   "at": "2026-12-03T12:15-05:00",
-   "name": "Harold Fannin Jr.",
-   "team": "CLE",
-   "pos": "TE",
-   "rank": 80,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Concussion",
    "news": false,
    "week": 13
   }

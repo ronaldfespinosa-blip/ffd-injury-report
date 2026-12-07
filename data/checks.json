@@ -2,6 +2,13 @@
  "week": 13,
  "checks": [
   {
+   "name": "MarShawn Lloyd",
+   "team": "GB",
+   "check": "non_injury_news",
+   "detail": "Coach's Decision",
+   "action": "left off the report"
+  },
+  {
    "name": "Jeremiyah Love",
    "team": "ARI",
    "check": "ir_longer_than_typical",
@@ -13,13 +20,6 @@
    "team": "DET",
    "check": "ir_longer_than_typical",
    "detail": "Back usually 0\u20132 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Romeo Doubs",
-   "team": "NE",
-   "check": "ir_longer_than_typical",
-   "detail": "Shoulder usually 0\u20132 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
@@ -100,6 +100,13 @@
    "action": "no recovery note or re-injury risk"
   },
   {
+   "name": "Chimere Dike",
+   "team": "TEN",
+   "check": "ir_longer_than_typical",
+   "detail": "Shoulder usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "TreVeyon Henderson",
    "team": "NE",
    "check": "ir_longer_than_typical",
@@ -119,6 +126,20 @@
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Drake London",
+   "team": "ATL",
+   "check": "unmatched_label",
+   "detail": "Arm",
+   "action": "generic note; add it to return-timelines.json"
+  },
+  {
+   "name": "Jameson Williams",
+   "team": "DET",
+   "check": "unmatched_label",
+   "detail": "Arm",
+   "action": "generic note; add it to return-timelines.json"
   }
  ]
 }

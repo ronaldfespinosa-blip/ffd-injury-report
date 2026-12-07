@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-06T15:26",
+ "fetched_et": "2026-12-07T08:13",
  "players": [
   {
    "id": "",
@@ -561,6 +561,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "7021",
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "team": "PIT",
+   "status": "Out",
+   "part": "Concussion"
+  },
+  {
+   "id": "",
    "sleeper_id": "11895",
    "name": "Mason Tipton",
    "pos": "WR",
@@ -666,6 +675,15 @@
    "team": "CHI",
    "status": "IR",
    "part": "Knee"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13423",
+   "name": "Eli Heidenreich",
+   "pos": "RB",
+   "team": "PIT",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -840,6 +858,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "12495",
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "team": "MIA",
+   "status": "Questionable",
+   "part": "Ankle"
+  },
+  {
+   "id": "",
    "sleeper_id": "8917",
    "name": "KaVontae Turpin",
    "pos": "WR",
@@ -966,12 +993,30 @@
   },
   {
    "id": "",
+   "sleeper_id": "9221",
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "status": "Questionable",
+   "part": "Ankle"
+  },
+  {
+   "id": "",
    "sleeper_id": "7610",
    "name": "Trey Lance",
    "pos": "QB",
    "team": "LAC",
    "status": "IR",
    "part": "Groin"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13429",
+   "name": "Seydou Traore",
+   "pos": "TE",
+   "team": "MIA",
+   "status": "Questionable",
+   "part": "Calf"
   },
   {
    "id": "",
@@ -999,15 +1044,6 @@
    "team": "NO",
    "status": "IR",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "11628",
-   "name": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "team": "HOU",
-   "status": "Questionable",
-   "part": "Hamstring"
   },
   {
    "id": "00-0030279",
@@ -1071,6 +1107,15 @@
    "team": "LV",
    "status": "Out",
    "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "12512",
+   "name": "Quinshon Judkins",
+   "pos": "RB",
+   "team": "CLE",
+   "status": "Questionable",
+   "part": "Undisclosed"
   },
   {
    "id": "",
@@ -1308,15 +1353,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "7600",
-   "name": "Pat Freiermuth",
-   "pos": "TE",
-   "team": "PIT",
-   "status": "Questionable",
-   "part": "Illness"
-  },
-  {
-   "id": "",
    "sleeper_id": "10212",
    "name": "Josh Whyle",
    "pos": "TE",
@@ -1488,6 +1524,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "11560",
+   "name": "Caleb Williams",
+   "pos": "QB",
+   "team": "CHI",
+   "status": "Questionable",
+   "part": "Finger"
+  },
+  {
+   "id": "",
    "sleeper_id": "11320",
    "name": "Nikko Remigio",
    "pos": "WR",
@@ -1587,6 +1632,24 @@
   },
   {
    "id": "",
+   "sleeper_id": "13491",
+   "name": "Kaden Wetjen",
+   "pos": "WR",
+   "team": "PIT",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13289",
+   "name": "Drew Allar",
+   "pos": "QB",
+   "team": "PIT",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
    "sleeper_id": "11604",
    "name": "Brock Bowers",
    "pos": "TE",
@@ -1641,15 +1704,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "6819",
-   "name": "Michael Pittman Jr.",
-   "pos": "WR",
-   "team": "PIT",
-   "status": "Questionable",
-   "part": "Foot"
-  },
-  {
-   "id": "",
    "sleeper_id": "13437",
    "name": "Noah Whittington",
    "pos": "RB",
@@ -1682,6 +1736,15 @@
    "pos": "WR",
    "team": "KC",
    "status": "IR",
+   "part": "Ankle"
+  },
+  {
+   "id": "",
+   "sleeper_id": "12501",
+   "name": "Matthew Golden",
+   "pos": "WR",
+   "team": "GB",
+   "status": "Questionable",
    "part": "Ankle"
   },
   {

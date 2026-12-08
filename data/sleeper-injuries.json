@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-07T08:13",
+ "fetched_et": "2026-12-08T13:14",
  "players": [
   {
    "id": "",
@@ -405,6 +405,15 @@
    "team": "NE",
    "status": "IR",
    "part": "Undisclosed"
+  },
+  {
+   "id": "",
+   "sleeper_id": "9501",
+   "name": "DeMario Douglas",
+   "pos": "WR",
+   "team": "NE",
+   "status": "Questionable",
+   "part": "Ankle"
   },
   {
    "id": "00-0028986",
@@ -1015,7 +1024,7 @@
    "name": "Seydou Traore",
    "pos": "TE",
    "team": "MIA",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Calf"
   },
   {
@@ -1062,6 +1071,15 @@
    "team": "SF",
    "status": "Out",
    "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "7204",
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "team": "NE",
+   "status": "Questionable",
+   "part": "Knee"
   },
   {
    "id": "",
@@ -1334,6 +1352,15 @@
    "part": "Hamstring"
   },
   {
+   "id": "",
+   "sleeper_id": "8150",
+   "name": "Kyren Williams",
+   "pos": "RB",
+   "team": "LAR",
+   "status": "Questionable",
+   "part": "Toe"
+  },
+  {
    "id": "00-0032950",
    "sleeper_id": "3161",
    "name": "Carson Wentz",
@@ -1595,6 +1622,15 @@
    "part": "Knee - ACL"
   },
   {
+   "id": "00-0033319",
+   "sleeper_id": "4464",
+   "name": "Nick Mullens",
+   "pos": "QB",
+   "team": "SEA",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
    "id": "",
    "sleeper_id": "11588",
    "name": "Jawhar Jordan",
@@ -1683,6 +1719,15 @@
    "team": "ATL",
    "status": "Out",
    "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "9756",
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "team": "MIN",
+   "status": "Questionable",
+   "part": "Thumb"
   },
   {
    "id": "00-0034613",

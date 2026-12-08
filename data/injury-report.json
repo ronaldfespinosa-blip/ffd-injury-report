@@ -2,9 +2,9 @@
  "season": 2026,
  "week": 13,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-08T04:20:04Z",
- "week_complete": false,
- "next_week": 13,
+ "generated": "2026-12-08T18:14:17Z",
+ "week_complete": true,
+ "next_week": 14,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
  "players": [
   {
@@ -107,7 +107,7 @@
     }
    ],
    "back": "Missed Week 13. Week 14 status TBD",
-   "pickup": "Chris Rodriguez Jr.",
+   "pickup": "J.K. Dobbins",
    "rank": 46,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -145,7 +145,7 @@
     }
    ],
    "back": "Missed Week 13. Week 14 status TBD",
-   "pickup": "Josh Cameron",
+   "pickup": "Brian Thomas Jr.",
    "rank": 55,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -178,7 +178,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 13",
+   "back": "Missed Week 13. Week 14 status TBD",
    "pickup": "",
    "rank": 62,
    "dyn_rank": null,
@@ -190,6 +190,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-06T06:47-05:00"
   },
   {
@@ -254,7 +255,7 @@
     }
    ],
    "back": "Missed Week 13. Week 14 status TBD",
-   "pickup": "Johnny Mundt",
+   "pickup": "Eli Stowers",
    "rank": 130,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -292,7 +293,7 @@
     }
    ],
    "back": "Missed Week 13. Week 14 status TBD",
-   "pickup": "Josh Kelly",
+   "pickup": "",
    "rank": 131,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -481,7 +482,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 13",
+   "back": "Missed Week 13. Week 14 status TBD",
    "pickup": "Brevyn Spann-Ford",
    "rank": 188,
    "dyn_rank": null,
@@ -493,6 +494,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-06T06:47-05:00"
   },
   {
@@ -519,7 +521,7 @@
     }
    ],
    "back": "Missed Week 13. Week 14 status TBD",
-   "pickup": "Jaylin Lane",
+   "pickup": "",
    "rank": 195,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -557,7 +559,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "Jalin Hyatt",
+   "pickup": "Xavier Gipson",
    "rank": 20,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -861,7 +863,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "Jeshaun Jones",
+   "pickup": "Cody White",
    "rank": 85,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -899,7 +901,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "J. Michael Sturdivant",
+   "pickup": "Skyy Moore",
    "rank": 87,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -975,7 +977,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "Xavier Restrepo",
+   "pickup": "Calvin Ridley",
    "rank": 89,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -1123,7 +1125,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "Max Hurleman",
+   "pickup": "Kaden Wetjen",
    "rank": 141,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -1199,7 +1201,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "KeAndre Lambert-Smith",
+   "pickup": "Theo Wease Jr.",
    "rank": 177,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -1301,7 +1303,7 @@
     }
    ],
    "back": "Week 13 game played. Week 14 status TBD",
-   "pickup": "",
+   "pickup": "Beaux Collins",
    "rank": 198,
    "dyn_rank": null,
    "source_date": "2026-12-04",
@@ -1351,7 +1353,7 @@
    "practice_code": "",
    "trail": [],
    "back": "Hurt Week 13. Week 14 status TBD",
-   "pickup": "Zachariah Branch",
+   "pickup": "Chris Blair",
    "rank": 16,
    "dyn_rank": 11,
    "source_date": "2026-12-07",
@@ -2284,7 +2286,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 13",
    "pickup": "",
    "rank": 132,
    "dyn_rank": null,
@@ -2296,6 +2298,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-06T06:47-05:00"
   },
   {

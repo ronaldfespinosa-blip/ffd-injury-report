@@ -1,47 +1,19 @@
 {
- "week": 13,
+ "week": 14,
  "checks": [
-  {
-   "name": "MarShawn Lloyd",
-   "team": "GB",
-   "check": "non_injury_news",
-   "detail": "Coach's Decision",
-   "action": "left off the report"
-  },
-  {
-   "name": "Jeremiyah Love",
-   "team": "ARI",
-   "check": "ir_longer_than_typical",
-   "detail": "Ankle usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Isiah Pacheco",
-   "team": "DET",
-   "check": "ir_longer_than_typical",
-   "detail": "Back usually 0\u20132 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Tyrone Tracy Jr.",
-   "team": "NYG",
-   "check": "ir_longer_than_typical",
-   "detail": "Hamstring usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Tank Bigsby",
-   "team": "PHI",
-   "check": "ir_longer_than_typical",
-   "detail": "Abdomen usually 0\u20132 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
   {
    "name": "Davante Adams",
    "team": "LA",
    "check": "non_injury",
    "detail": "Not injury: Resting player",
    "action": "no recovery note or re-injury risk"
+  },
+  {
+   "name": "Lamar Jackson",
+   "team": "BAL",
+   "check": "ir_longer_than_typical",
+   "detail": "Thumb usually 0\u20131 games",
+   "action": "note reworded to say the IR stint is longer than typical"
   },
   {
    "name": "Terry McLaurin",
@@ -72,10 +44,17 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "Malik Davis",
-   "team": "DAL",
+   "name": "Isiah Pacheco",
+   "team": "DET",
    "check": "ir_longer_than_typical",
-   "detail": "Hip usually 0\u20132 games",
+   "detail": "Back usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Alec Pierce",
+   "team": "IND",
+   "check": "ir_longer_than_typical",
+   "detail": "Heel usually 0\u20132 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
@@ -93,11 +72,18 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "Michael Wilson",
-   "team": "ARI",
-   "check": "non_injury",
-   "detail": "Not injury: Resting player",
-   "action": "no recovery note or re-injury risk"
+   "name": "Tank Bigsby",
+   "team": "PHI",
+   "check": "ir_longer_than_typical",
+   "detail": "Abdomen usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "check": "ir_longer_than_typical",
+   "detail": "Hamstring usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
   },
   {
    "name": "Chimere Dike",
@@ -126,20 +112,6 @@
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Drake London",
-   "team": "ATL",
-   "check": "unmatched_label",
-   "detail": "Arm",
-   "action": "generic note; add it to return-timelines.json"
-  },
-  {
-   "name": "Jameson Williams",
-   "team": "DET",
-   "check": "unmatched_label",
-   "detail": "Arm",
-   "action": "generic note; add it to return-timelines.json"
   }
  ]
 }

@@ -51,6 +51,13 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
+   "name": "David Montgomery",
+   "team": "HOU",
+   "check": "ir_longer_than_typical",
+   "detail": "Foot usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Jalen Hurts",
    "team": "PHI",
    "check": "override",
@@ -83,6 +90,13 @@
    "team": "PHI",
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Michael Penix Jr.",
+   "team": "ATL",
+   "check": "ir_longer_than_typical",
+   "detail": "Back usually 0\u20132 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {

@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 14,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-13T05:56:29Z",
+ "generated": "2026-12-13T21:25:08Z",
  "week_complete": false,
  "next_week": 14,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -80,6 +80,43 @@
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
    "changed": "2026-12-12T06:17-05:00"
+  },
+  {
+   "name": "Parker Washington",
+   "pos": "WR",
+   "team": "JAX",
+   "status": "Out",
+   "condition": "Critical",
+   "injury": "Shoulder",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "LP"
+    },
+    {
+     "d": "Fri",
+     "s": "LP"
+    },
+    {
+     "d": "Sat",
+     "s": "LP"
+    }
+   ],
+   "back": "Out Week 14",
+   "pickup": "Brian Thomas Jr.",
+   "rank": 55,
+   "dyn_rank": null,
+   "source_date": "2026-12-12",
+   "source_label": "Saturday\u2019s final Week 14 report",
+   "typical": "1\u20132 games",
+   "reinjury": "Moderate",
+   "note": "AC sprains are often played through with padding. Dislocations tend to recur.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "Drake Maye",
@@ -176,7 +213,7 @@
     }
    ],
    "back": "Out Week 14",
-   "pickup": "",
+   "pickup": "Josh Kelly",
    "rank": 131,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -257,43 +294,6 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
-   "changed": "2026-12-12T06:17-05:00"
-  },
-  {
-   "name": "Luke McCaffrey",
-   "pos": "WR",
-   "team": "WAS",
-   "status": "Out",
-   "condition": "Critical",
-   "injury": "Neck",
-   "practice": "Did Not Participate In Practice",
-   "practice_code": "DNP",
-   "trail": [
-    {
-     "d": "Wed",
-     "s": "DNP"
-    },
-    {
-     "d": "Thu",
-     "s": "DNP"
-    },
-    {
-     "d": "Fri",
-     "s": "DNP"
-    }
-   ],
-   "back": "Out Week 14",
-   "pickup": "",
-   "rank": 195,
-   "dyn_rank": null,
-   "source_date": "2026-12-11",
-   "source_label": "Friday\u2019s final Week 14 report",
-   "typical": "1\u20132 games",
-   "reinjury": "Moderate",
-   "note": "Stingers usually clear in days. Neck injuries that need imaging can mean IR.",
-   "evidence": "estimate",
-   "source": "",
-   "source_url": "",
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -439,6 +439,43 @@
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
    "changed": "2026-12-12T06:17-05:00"
+  },
+  {
+   "name": "Bhayshul Tuten",
+   "pos": "RB",
+   "team": "JAX",
+   "status": "Questionable",
+   "condition": "Fair",
+   "injury": "Ankle",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "LP"
+    },
+    {
+     "d": "Fri",
+     "s": "LP"
+    },
+    {
+     "d": "Sat",
+     "s": "LP"
+    }
+   ],
+   "back": "Game-time call",
+   "pickup": "J.K. Dobbins",
+   "rank": 46,
+   "dyn_rank": null,
+   "source_date": "2026-12-12",
+   "source_label": "Saturday\u2019s final Week 14 report",
+   "typical": "0\u20133 games",
+   "reinjury": "Moderate",
+   "note": "Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
+   "evidence": "study",
+   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "Mike Evans",
@@ -589,6 +626,43 @@
    "changed": "2026-12-12T06:17-05:00"
   },
   {
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "team": "PIT",
+   "status": "Questionable",
+   "condition": "Serious",
+   "injury": "Concussion",
+   "practice": "Did Not Participate In Practice",
+   "practice_code": "DNP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "LP"
+    },
+    {
+     "d": "Fri",
+     "s": "FP"
+    },
+    {
+     "d": "Sat",
+     "s": "DNP"
+    }
+   ],
+   "back": "Game-time call",
+   "pickup": "Lew Nichols",
+   "rank": 97,
+   "dyn_rank": null,
+   "source_date": "2026-12-12",
+   "source_label": "Saturday\u2019s final Week 14 report",
+   "typical": "0\u20132 games",
+   "reinjury": "Low",
+   "note": "NFL players missed a median of 9 days after a concussion. 59% missed at least one game, and only 38% concussed on a Sunday played the next Sunday.",
+   "evidence": "study",
+   "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "changed": "2026-12-13T16:25-05:00"
+  },
+  {
    "name": "Deebo Samuel Sr.",
    "pos": "WR",
    "team": "SF",
@@ -624,6 +698,43 @@
    "source": "",
    "source_url": "",
    "changed": "2026-12-12T06:17-05:00"
+  },
+  {
+   "name": "Tank Bigsby",
+   "pos": "RB",
+   "team": "PHI",
+   "status": "Questionable",
+   "condition": "Good",
+   "injury": "Abdomen",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
+   "trail": [
+    {
+     "d": "Wed",
+     "s": "FP"
+    },
+    {
+     "d": "Thu",
+     "s": "FP"
+    },
+    {
+     "d": "Fri",
+     "s": "FP"
+    }
+   ],
+   "back": "Game-time call",
+   "pickup": "Will Shipley",
+   "rank": 156,
+   "dyn_rank": null,
+   "source_date": "2026-12-11",
+   "source_label": "Friday\u2019s final Week 14 report",
+   "typical": "0\u20132 games",
+   "reinjury": "Moderate",
+   "note": "Trunk and hip injuries are usually played through, but they can cap snaps.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "Seth McGowan",
@@ -682,7 +793,7 @@
     }
    ],
    "back": "Game-time call",
-   "pickup": "Theo Wease Jr.",
+   "pickup": "Luke Grimm",
    "rank": 177,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -727,6 +838,43 @@
    "source": "",
    "source_url": "",
    "changed": "2026-12-12T06:17-05:00"
+  },
+  {
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "team": "DET",
+   "status": "Questionable",
+   "condition": "Good",
+   "injury": "Back",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
+   "trail": [
+    {
+     "d": "Wed",
+     "s": "FP"
+    },
+    {
+     "d": "Thu",
+     "s": "FP"
+    },
+    {
+     "d": "Fri",
+     "s": "FP"
+    }
+   ],
+   "back": "Game-time call",
+   "pickup": "Jacob Saylors",
+   "rank": 200,
+   "dyn_rank": null,
+   "source_date": "2026-12-11",
+   "source_label": "Friday\u2019s final Week 14 report",
+   "typical": "0\u20132 games",
+   "reinjury": "Moderate",
+   "note": "Trunk and hip injuries are usually played through, but they can cap snaps.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "Christian McCaffrey",
@@ -1058,43 +1206,6 @@
    "changed": "2026-12-12T06:17-05:00"
   },
   {
-   "name": "Bhayshul Tuten",
-   "pos": "RB",
-   "team": "JAX",
-   "status": "Cleared",
-   "condition": "Good",
-   "injury": "Ankle",
-   "practice": "Limited Participation in Practice",
-   "practice_code": "LP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "LP"
-    },
-    {
-     "d": "Fri",
-     "s": "LP"
-    },
-    {
-     "d": "Sat",
-     "s": "LP"
-    }
-   ],
-   "back": "Expected to play",
-   "pickup": "",
-   "rank": 46,
-   "dyn_rank": null,
-   "source_date": "2026-12-12",
-   "source_label": "Saturday\u2019s final Week 14 report",
-   "typical": "\u2014",
-   "reinjury": "Moderate",
-   "note": "Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
-   "evidence": "study",
-   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
-   "changed": "2026-12-13T00:56-05:00"
-  },
-  {
    "name": "DeVonta Smith",
    "pos": "WR",
    "team": "PHI",
@@ -1130,43 +1241,6 @@
    "source": "",
    "source_url": "",
    "changed": "2026-12-12T06:17-05:00"
-  },
-  {
-   "name": "Parker Washington",
-   "pos": "WR",
-   "team": "JAX",
-   "status": "Cleared",
-   "condition": "Good",
-   "injury": "Shoulder",
-   "practice": "Limited Participation in Practice",
-   "practice_code": "LP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "LP"
-    },
-    {
-     "d": "Fri",
-     "s": "LP"
-    },
-    {
-     "d": "Sat",
-     "s": "LP"
-    }
-   ],
-   "back": "Expected to play",
-   "pickup": "",
-   "rank": 55,
-   "dyn_rank": null,
-   "source_date": "2026-12-12",
-   "source_label": "Saturday\u2019s final Week 14 report",
-   "typical": "\u2014",
-   "reinjury": "Moderate",
-   "note": "AC sprains are often played through with padding. Dislocations tend to recur.",
-   "evidence": "estimate",
-   "source": "",
-   "source_url": "",
-   "changed": "2026-12-13T00:56-05:00"
   },
   {
    "name": "Jayden Daniels",
@@ -1388,43 +1462,6 @@
    "changed": "2026-12-12T06:17-05:00"
   },
   {
-   "name": "Rico Dowdle",
-   "pos": "RB",
-   "team": "PIT",
-   "status": "Cleared",
-   "condition": "Good",
-   "injury": "Concussion",
-   "practice": "Full Participation in Practice",
-   "practice_code": "FP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "LP"
-    },
-    {
-     "d": "Fri",
-     "s": "FP"
-    },
-    {
-     "d": "Sat",
-     "s": "FP"
-    }
-   ],
-   "back": "Expected to play",
-   "pickup": "",
-   "rank": 97,
-   "dyn_rank": null,
-   "source_date": "2026-12-12",
-   "source_label": "Saturday\u2019s final Week 14 report",
-   "typical": "\u2014",
-   "reinjury": "Low",
-   "note": "NFL players missed a median of 9 days after a concussion. 59% missed at least one game, and only 38% concussed on a Sunday played the next Sunday.",
-   "evidence": "study",
-   "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
-   "changed": "2026-12-13T00:56-05:00"
-  },
-  {
    "name": "KC Concepcion",
    "pos": "WR",
    "team": "CLE",
@@ -1534,8 +1571,8 @@
    "status": "Cleared",
    "condition": "Good",
    "injury": "Ankle",
-   "practice": "Limited Participation in Practice",
-   "practice_code": "LP",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
    "trail": [
     {
      "d": "Thu",
@@ -1547,7 +1584,7 @@
     },
     {
      "d": "Sat",
-     "s": "LP"
+     "s": "FP"
     }
    ],
    "back": "Expected to play",
@@ -1562,7 +1599,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
-   "changed": "2026-12-13T00:56-05:00"
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "Patrick Mahomes",
@@ -1711,6 +1748,43 @@
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
    "changed": "2026-12-12T06:17-05:00"
+  },
+  {
+   "name": "Tyrone Tracy Jr.",
+   "pos": "RB",
+   "team": "NYG",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Hamstring",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Wed",
+     "s": "LP"
+    },
+    {
+     "d": "Thu",
+     "s": "LP"
+    },
+    {
+     "d": "Fri",
+     "s": "LP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 173,
+   "dyn_rank": null,
+   "source_date": "2026-12-11",
+   "source_label": "Friday\u2019s final Week 14 report",
+   "typical": "\u2014",
+   "reinjury": "High",
+   "note": "About a third of NFL hamstring strains recur, and players who come back within two weeks carry the highest re-injury risk.",
+   "evidence": "study",
+   "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
+   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "Bryce Young",
@@ -2151,43 +2225,6 @@
    "changed": null
   },
   {
-   "name": "Tank Bigsby",
-   "pos": "RB",
-   "team": "PHI",
-   "status": "IR",
-   "condition": "Critical",
-   "injury": "Abdomen",
-   "practice": "",
-   "practice_code": "",
-   "trail": [
-    {
-     "d": "Wed",
-     "s": "FP"
-    },
-    {
-     "d": "Thu",
-     "s": "FP"
-    },
-    {
-     "d": "Fri",
-     "s": "FP"
-    }
-   ],
-   "back": "Eligible Week 9",
-   "pickup": "",
-   "rank": 156,
-   "dyn_rank": 211,
-   "source_date": null,
-   "source_label": "",
-   "typical": "IR: 4+ games",
-   "reinjury": "Moderate",
-   "note": "He's on IR, so he's out at least four games. That's longer than a typical abdomen injury, so expect more than the routine version. Routine case: Trunk and hip injuries are usually played through, but they can cap snaps.",
-   "evidence": "estimate",
-   "source": "",
-   "source_url": "",
-   "changed": null
-  },
-  {
    "name": "Terrance Ferguson",
    "pos": "TE",
    "team": "LA",
@@ -2332,43 +2369,6 @@
    "changed": "2026-12-02T10:04-05:00"
   },
   {
-   "name": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "team": "NYG",
-   "status": "IR",
-   "condition": "Critical",
-   "injury": "Hamstring",
-   "practice": "",
-   "practice_code": "",
-   "trail": [
-    {
-     "d": "Wed",
-     "s": "LP"
-    },
-    {
-     "d": "Thu",
-     "s": "LP"
-    },
-    {
-     "d": "Fri",
-     "s": "LP"
-    }
-   ],
-   "back": "Eligible Week 13",
-   "pickup": "",
-   "rank": 173,
-   "dyn_rank": 209,
-   "source_date": null,
-   "source_label": "",
-   "typical": "IR: 4+ games",
-   "reinjury": "High",
-   "note": "He's on IR, so he's out at least four games. That's longer than a typical hamstring injury, so expect more than the routine version. Routine case: About a third of NFL hamstring strains recur, and players who come back within two weeks carry the highest re-injury risk.",
-   "evidence": "study",
-   "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
-   "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
-   "changed": "2026-12-03T12:15-05:00"
-  },
-  {
    "name": "Jayden Reed",
    "pos": "WR",
    "team": "GB",
@@ -2441,41 +2441,41 @@
    "changed": null
   },
   {
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "team": "DET",
+   "name": "Luke McCaffrey",
+   "pos": "WR",
+   "team": "WAS",
    "status": "IR",
    "condition": "Critical",
-   "injury": "Back",
+   "injury": "Neck",
    "practice": "",
    "practice_code": "",
    "trail": [
     {
      "d": "Wed",
-     "s": "FP"
+     "s": "DNP"
     },
     {
      "d": "Thu",
-     "s": "FP"
+     "s": "DNP"
     },
     {
      "d": "Fri",
-     "s": "FP"
+     "s": "DNP"
     }
    ],
-   "back": "Eligible Week 5",
+   "back": "Eligible Week 18",
    "pickup": "",
-   "rank": 200,
-   "dyn_rank": 368,
+   "rank": 195,
+   "dyn_rank": 430,
    "source_date": null,
    "source_label": "",
    "typical": "IR: 4+ games",
    "reinjury": "Moderate",
-   "note": "He's on IR, so he's out at least four games. That's longer than a typical back injury, so expect more than the routine version. Routine case: Trunk and hip injuries are usually played through, but they can cap snaps.",
+   "note": "Stingers usually clear in days. Neck injuries that need imaging can mean IR.",
    "evidence": "estimate",
    "source": "",
    "source_url": "",
-   "changed": "2026-12-03T12:15-05:00"
+   "changed": "2026-12-13T16:25-05:00"
   },
   {
    "name": "De'Von Achane",
@@ -2695,6 +2695,97 @@
   }
  ],
  "recent_changes": [
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Bhayshul Tuten",
+   "team": "JAX",
+   "pos": "RB",
+   "rank": 46,
+   "kind": "status",
+   "from": "Cleared",
+   "to": "Questionable",
+   "injury": "Ankle",
+   "news": false,
+   "week": 14
+  },
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Parker Washington",
+   "team": "JAX",
+   "pos": "WR",
+   "rank": 55,
+   "kind": "status",
+   "from": "Cleared",
+   "to": "Out",
+   "injury": "Shoulder",
+   "news": false,
+   "week": 14
+  },
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Rico Dowdle",
+   "team": "PIT",
+   "pos": "RB",
+   "rank": 97,
+   "kind": "status",
+   "from": "Cleared",
+   "to": "Questionable",
+   "injury": "Concussion",
+   "news": false,
+   "week": 14
+  },
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Tank Bigsby",
+   "team": "PHI",
+   "pos": "RB",
+   "rank": 156,
+   "kind": "status",
+   "from": "IR",
+   "to": "Questionable",
+   "injury": "Abdomen",
+   "news": false,
+   "week": 14
+  },
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Tyrone Tracy Jr.",
+   "team": "NYG",
+   "pos": "RB",
+   "rank": 173,
+   "kind": "status",
+   "from": "IR",
+   "to": "Cleared",
+   "injury": "Hamstring",
+   "news": false,
+   "week": 14
+  },
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Luke McCaffrey",
+   "team": "WAS",
+   "pos": "WR",
+   "rank": 195,
+   "kind": "status",
+   "from": "Out",
+   "to": "IR",
+   "injury": "Neck",
+   "news": false,
+   "week": 14
+  },
+  {
+   "at": "2026-12-13T16:25-05:00",
+   "name": "Isiah Pacheco",
+   "team": "DET",
+   "pos": "RB",
+   "rank": 200,
+   "kind": "status",
+   "from": "IR",
+   "to": "Questionable",
+   "injury": "Back",
+   "news": false,
+   "week": 14
+  },
   {
    "at": "2026-12-13T00:56-05:00",
    "name": "Bhayshul Tuten",
@@ -3641,97 +3732,6 @@
    "from": null,
    "to": "Practicing",
    "injury": "Rib",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "DeVonta Smith",
-   "team": "PHI",
-   "pos": "WR",
-   "rank": 48,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Glute",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Quinshon Judkins",
-   "team": "CLE",
-   "pos": "RB",
-   "rank": 49,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Concussion",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Jayden Daniels",
-   "team": "WAS",
-   "pos": "QB",
-   "rank": 57,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Ankle",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Mike Evans",
-   "team": "SF",
-   "pos": "WR",
-   "rank": 60,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Achilles",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Kyle Pitts",
-   "team": "ATL",
-   "pos": "TE",
-   "rank": 71,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Foot",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Drake Maye",
-   "team": "NE",
-   "pos": "QB",
-   "rank": 72,
-   "kind": "status",
-   "from": "Practicing",
-   "to": "Out",
-   "injury": "Fibula",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Chris Godwin Jr.",
-   "team": "TB",
-   "pos": "WR",
-   "rank": 74,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Shoulder",
    "news": false,
    "week": 14
   }

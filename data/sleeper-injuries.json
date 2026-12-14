@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-13T16:25",
+ "fetched_et": "2026-12-14T08:57",
  "players": [
   {
    "id": "",
@@ -389,6 +389,15 @@
    "part": "Knee"
   },
   {
+   "id": "00-0033873",
+   "sleeper_id": "4046",
+   "name": "Patrick Mahomes",
+   "pos": "QB",
+   "team": "KC",
+   "status": "Questionable",
+   "part": "Hamstring"
+  },
+  {
    "id": "",
    "sleeper_id": "8125",
    "name": "Calvin Austin III",
@@ -624,6 +633,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "9484",
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "team": "GB",
+   "status": "Out",
+   "part": "Knee"
+  },
+  {
+   "id": "",
    "sleeper_id": "11597",
    "name": "Theo Johnson",
    "pos": "TE",
@@ -693,6 +711,15 @@
    "team": "IND",
    "status": "Out",
    "part": "Hamstring"
+  },
+  {
+   "id": "",
+   "sleeper_id": "8861",
+   "name": "Irvin Charles",
+   "pos": "WR",
+   "team": "SEA",
+   "status": "Questionable",
+   "part": "Concussion"
   },
   {
    "id": "00-0033375",
@@ -1011,6 +1038,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "12483",
+   "name": "Jack Bech",
+   "pos": "WR",
+   "team": "LV",
+   "status": "Questionable",
+   "part": "Concussion"
+  },
+  {
+   "id": "",
    "sleeper_id": "7568",
    "name": "Brevin Jordan",
    "pos": "TE",
@@ -1026,6 +1062,15 @@
    "team": "MIA",
    "status": "IR",
    "part": "Calf"
+  },
+  {
+   "id": "",
+   "sleeper_id": "7090",
+   "name": "Darnell Mooney",
+   "pos": "WR",
+   "team": "NYG",
+   "status": "Questionable",
+   "part": "Knee"
   },
   {
    "id": "",
@@ -1116,6 +1161,15 @@
    "team": "GB",
    "status": "PUP",
    "part": "Undisclosed"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11581",
+   "name": "MarShawn Lloyd",
+   "pos": "RB",
+   "team": "GB",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -1506,6 +1560,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "13402",
+   "name": "Skyler Bell",
+   "pos": "WR",
+   "team": "BUF",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
    "sleeper_id": "8800",
    "name": "Malik Davis",
    "pos": "RB",
@@ -1638,15 +1701,6 @@
    "team": "CLE",
    "status": "PUP",
    "part": "Personal"
-  },
-  {
-   "id": "00-0035700",
-   "sleeper_id": "5850",
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "team": "GB",
-   "status": "Questionable",
-   "part": "Finger"
   },
   {
    "id": "00-0035544",

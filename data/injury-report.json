@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 14,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-13T21:25:08Z",
+ "generated": "2026-12-14T13:57:03Z",
  "week_complete": false,
  "next_week": 14,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -30,7 +30,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Sam Roush",
    "rank": 25,
    "dyn_rank": null,
@@ -42,6 +42,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -67,7 +68,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Dylan Sampson",
    "rank": 49,
    "dyn_rank": null,
@@ -79,6 +80,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -175,7 +177,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Eli Stowers",
    "rank": 130,
    "dyn_rank": null,
@@ -187,6 +189,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -212,7 +215,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Josh Kelly",
    "rank": 131,
    "dyn_rank": null,
@@ -224,6 +227,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -249,7 +253,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Spencer Rattler",
    "rank": 133,
    "dyn_rank": null,
@@ -261,6 +265,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -282,7 +287,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Jaleel McLaughlin",
    "rank": 182,
    "dyn_rank": null,
@@ -294,6 +299,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -319,7 +325,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Unlikely Week 14",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Elijah Sarratt",
    "rank": 179,
    "dyn_rank": null,
@@ -331,6 +337,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -356,7 +363,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Sione Vaki",
    "rank": 1,
    "dyn_rank": null,
@@ -368,6 +375,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -389,7 +397,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Michael Mayer",
    "rank": 17,
    "dyn_rank": null,
@@ -401,6 +409,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -426,7 +435,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Kyle Monangai",
    "rank": 26,
    "dyn_rank": null,
@@ -438,6 +447,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -500,7 +510,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Jordan Watkins",
    "rank": 60,
    "dyn_rank": null,
@@ -512,6 +522,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -537,7 +548,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Charlie Woerner",
    "rank": 71,
    "dyn_rank": null,
@@ -549,6 +560,7 @@
    "evidence": "study",
    "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
    "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -574,7 +586,7 @@
      "s": "FP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Tez Johnson",
    "rank": 74,
    "dyn_rank": null,
@@ -586,6 +598,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -611,7 +624,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Kaleb Johnson",
    "rank": 88,
    "dyn_rank": null,
@@ -623,6 +636,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -685,7 +699,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Demarcus Robinson",
    "rank": 149,
    "dyn_rank": null,
@@ -697,6 +711,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -722,7 +737,7 @@
      "s": "FP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Will Shipley",
    "rank": 156,
    "dyn_rank": null,
@@ -734,6 +749,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
   },
   {
@@ -759,7 +775,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "DJ Giddens",
    "rank": 176,
    "dyn_rank": null,
@@ -771,6 +787,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -792,7 +809,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Luke Grimm",
    "rank": 177,
    "dyn_rank": null,
@@ -804,6 +821,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -825,7 +843,7 @@
      "s": "FP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "",
    "rank": 196,
    "dyn_rank": null,
@@ -837,6 +855,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -862,7 +881,7 @@
      "s": "FP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Jacob Saylors",
    "rank": 200,
    "dyn_rank": null,
@@ -874,7 +893,58 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
+  },
+  {
+   "name": "Tucker Kraft",
+   "pos": "TE",
+   "team": "GB",
+   "status": "Practicing",
+   "condition": "Serious",
+   "injury": "Knee",
+   "practice": "",
+   "practice_code": "",
+   "trail": [],
+   "back": "Hurt Week 14. Week 15 status TBD",
+   "pickup": "Mark Redman",
+   "rank": 59,
+   "dyn_rank": 55,
+   "source_date": "2026-12-14",
+   "source_label": "Reported by Monday",
+   "news": true,
+   "typical": "0\u20133 games",
+   "reinjury": "Moderate",
+   "note": "'Knee' covers everything from a bruise to a torn ligament. Most MCL sprains cost 2-6 weeks; ACL tears go straight to IR.",
+   "evidence": "study",
+   "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
+   "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "changed": "2026-12-14T08:57-05:00"
+  },
+  {
+   "name": "Caleb Douglas",
+   "pos": "WR",
+   "team": "MIA",
+   "status": "Practicing",
+   "condition": "Fair",
+   "injury": "Quadriceps",
+   "practice": "",
+   "practice_code": "",
+   "trail": [],
+   "back": "Hurt Week 14. Week 15 status TBD",
+   "pickup": "Chris Bell",
+   "rank": 150,
+   "dyn_rank": 107,
+   "source_date": "2026-12-14",
+   "source_label": "Reported by Monday",
+   "news": true,
+   "typical": "0\u20132 games",
+   "reinjury": "Moderate",
+   "note": "Thigh bruises usually cost little time; true quad strains behave more like hamstrings.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-14T08:57-05:00"
   },
   {
    "name": "Christian McCaffrey",
@@ -895,7 +965,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 7,
    "dyn_rank": null,
@@ -907,6 +977,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -932,7 +1003,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 14,
    "dyn_rank": null,
@@ -944,6 +1015,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -969,7 +1041,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 19,
    "dyn_rank": null,
@@ -981,6 +1053,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1006,7 +1079,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 20,
    "dyn_rank": null,
@@ -1018,6 +1091,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1043,7 +1117,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 29,
    "dyn_rank": null,
@@ -1055,6 +1129,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1080,7 +1155,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 31,
    "dyn_rank": null,
@@ -1092,6 +1167,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1117,7 +1193,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 33,
    "dyn_rank": null,
@@ -1129,6 +1205,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1154,7 +1231,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 40,
    "dyn_rank": null,
@@ -1166,6 +1243,7 @@
    "evidence": "study",
    "source": "Acute Gastrocnemius-Soleus Complex Injuries in NFL Athletes (PMC5298443)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5298443/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1191,7 +1269,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 42,
    "dyn_rank": null,
@@ -1203,6 +1281,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1228,7 +1307,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 48,
    "dyn_rank": null,
@@ -1240,6 +1319,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1265,7 +1345,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 57,
    "dyn_rank": null,
@@ -1277,6 +1357,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1302,7 +1383,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 80,
    "dyn_rank": null,
@@ -1314,6 +1395,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1373,7 +1455,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 87,
    "dyn_rank": null,
@@ -1385,6 +1467,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1410,7 +1493,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 89,
    "dyn_rank": null,
@@ -1422,6 +1505,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1447,7 +1531,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 93,
    "dyn_rank": null,
@@ -1459,6 +1543,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1484,7 +1569,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 99,
    "dyn_rank": null,
@@ -1496,6 +1581,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1513,7 +1599,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 102,
    "dyn_rank": null,
@@ -1525,6 +1611,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1550,7 +1637,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 107,
    "dyn_rank": null,
@@ -1562,6 +1649,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1624,7 +1712,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 118,
    "dyn_rank": null,
@@ -1636,6 +1724,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1661,7 +1750,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 129,
    "dyn_rank": null,
@@ -1673,6 +1762,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1735,7 +1825,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 158,
    "dyn_rank": null,
@@ -1747,6 +1837,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1772,7 +1863,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 173,
    "dyn_rank": null,
@@ -1784,6 +1875,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
   },
   {
@@ -1809,7 +1901,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 189,
    "dyn_rank": null,
@@ -1821,6 +1913,7 @@
    "evidence": "study",
    "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
    "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1846,7 +1939,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 192,
    "dyn_rank": null,
@@ -1858,6 +1951,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1883,7 +1977,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 193,
    "dyn_rank": null,
@@ -1895,6 +1989,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1920,7 +2015,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 194,
    "dyn_rank": null,
@@ -1932,6 +2027,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -1957,7 +2053,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 198,
    "dyn_rank": null,
@@ -1969,6 +2065,7 @@
    "evidence": "study",
    "source": "Jenkins et al., Orthop J Sports Med 2024; Bodendorfer et al., Phys Sportsmed 2023",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/39649523/",
+   "game_played": true,
    "changed": "2026-12-12T06:17-05:00"
   },
   {
@@ -2695,6 +2792,32 @@
   }
  ],
  "recent_changes": [
+  {
+   "at": "2026-12-14T08:57-05:00",
+   "name": "Tucker Kraft",
+   "team": "GB",
+   "pos": "TE",
+   "rank": 59,
+   "kind": "added",
+   "from": null,
+   "to": "Practicing",
+   "injury": "Knee",
+   "news": true,
+   "week": 14
+  },
+  {
+   "at": "2026-12-14T08:57-05:00",
+   "name": "Caleb Douglas",
+   "team": "MIA",
+   "pos": "WR",
+   "rank": 150,
+   "kind": "added",
+   "from": null,
+   "to": "Practicing",
+   "injury": "Quadriceps",
+   "news": true,
+   "week": 14
+  },
   {
    "at": "2026-12-13T16:25-05:00",
    "name": "Bhayshul Tuten",
@@ -3706,32 +3829,6 @@
    "from": null,
    "to": "Practicing",
    "injury": "Ankle",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Cam Skattebo",
-   "team": "NYG",
-   "pos": "RB",
-   "rank": 40,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Calf",
-   "news": false,
-   "week": 14
-  },
-  {
-   "at": "2026-12-10T04:31-05:00",
-   "name": "Christian Watson",
-   "team": "GB",
-   "pos": "WR",
-   "rank": 42,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Rib",
    "news": false,
    "week": 14
   }

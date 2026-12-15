@@ -2,9 +2,9 @@
  "season": 2026,
  "week": 14,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-14T13:57:03Z",
- "week_complete": false,
- "next_week": 14,
+ "generated": "2026-12-15T11:58:53Z",
+ "week_complete": true,
+ "next_week": 15,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
  "players": [
   {
@@ -106,7 +106,7 @@
      "s": "LP"
     }
    ],
-   "back": "Out Week 14",
+   "back": "Missed Week 14. Week 15 status TBD",
    "pickup": "Brian Thomas Jr.",
    "rank": 55,
    "dyn_rank": null,
@@ -118,6 +118,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
   },
   {
@@ -178,7 +179,7 @@
     }
    ],
    "back": "Missed Week 14. Week 15 status TBD",
-   "pickup": "Eli Stowers",
+   "pickup": "Zach Ertz",
    "rank": 130,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -216,7 +217,7 @@
     }
    ],
    "back": "Missed Week 14. Week 15 status TBD",
-   "pickup": "Josh Kelly",
+   "pickup": "",
    "rank": 131,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -473,7 +474,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "J.K. Dobbins",
    "rank": 46,
    "dyn_rank": null,
@@ -485,6 +486,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
   },
   {
@@ -511,7 +513,7 @@
     }
    ],
    "back": "Week 14 game played. Week 15 status TBD",
-   "pickup": "Jordan Watkins",
+   "pickup": "Demarcus Robinson",
    "rank": 60,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -625,7 +627,7 @@
     }
    ],
    "back": "Week 14 game played. Week 15 status TBD",
-   "pickup": "Kaleb Johnson",
+   "pickup": "Chris Brooks",
    "rank": 88,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -662,7 +664,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 14 game played. Week 15 status TBD",
    "pickup": "Lew Nichols",
    "rank": 97,
    "dyn_rank": null,
@@ -674,6 +676,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
   },
   {
@@ -700,7 +703,7 @@
     }
    ],
    "back": "Week 14 game played. Week 15 status TBD",
-   "pickup": "Demarcus Robinson",
+   "pickup": "Jordan Watkins",
    "rank": 149,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -810,7 +813,7 @@
     }
    ],
    "back": "Week 14 game played. Week 15 status TBD",
-   "pickup": "Luke Grimm",
+   "pickup": "Brenen Thompson",
    "rank": 177,
    "dyn_rank": null,
    "source_date": "2026-12-11",
@@ -907,7 +910,7 @@
    "practice_code": "",
    "trail": [],
    "back": "Hurt Week 14. Week 15 status TBD",
-   "pickup": "Mark Redman",
+   "pickup": "Thomas Yassmin",
    "rank": 59,
    "dyn_rank": 55,
    "source_date": "2026-12-14",
@@ -932,7 +935,7 @@
    "practice_code": "",
    "trail": [],
    "back": "Hurt Week 14. Week 15 status TBD",
-   "pickup": "Chris Bell",
+   "pickup": "Jalen Reagor",
    "rank": 150,
    "dyn_rank": 107,
    "source_date": "2026-12-14",
@@ -1675,7 +1678,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 117,
    "dyn_rank": null,
@@ -1687,6 +1690,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-13T16:25-05:00"
   },
   {
@@ -1788,7 +1792,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 14",
    "pickup": "",
    "rank": 151,
    "dyn_rank": null,
@@ -1800,6 +1804,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-12-13T00:56-05:00"
   },
   {

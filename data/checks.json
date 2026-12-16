@@ -58,6 +58,13 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
+   "name": "Malik Davis",
+   "team": "DAL",
+   "check": "ir_longer_than_typical",
+   "detail": "Hip usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Alec Pierce",
    "team": "IND",
    "check": "ir_longer_than_typical",
@@ -77,6 +84,13 @@
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Michael Wilson",
+   "team": "ARI",
+   "check": "non_injury",
+   "detail": "Not injury: Resting player",
+   "action": "no recovery note or re-injury risk"
   },
   {
    "name": "Michael Penix Jr.",
@@ -102,6 +116,13 @@
   {
    "name": "Terrance Ferguson",
    "team": "LA",
+   "check": "ir_longer_than_typical",
+   "detail": "Ankle usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Jeremiyah Love",
+   "team": "ARI",
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"

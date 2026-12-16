@@ -1,13 +1,6 @@
 {
- "week": 14,
+ "week": 15,
  "checks": [
-  {
-   "name": "MarShawn Lloyd",
-   "team": "GB",
-   "check": "non_injury_news",
-   "detail": "Coach's Decision",
-   "action": "left off the report"
-  },
   {
    "name": "Davante Adams",
    "team": "LA",

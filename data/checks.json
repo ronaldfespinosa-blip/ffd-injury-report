@@ -2,6 +2,20 @@
  "week": 15,
  "checks": [
   {
+   "name": "Jeremiyah Love",
+   "team": "ARI",
+   "check": "ir_longer_than_typical",
+   "detail": "Ankle usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Brian Robinson",
+   "team": "ATL",
+   "check": "ir_longer_than_typical",
+   "detail": "Hamstring usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Davante Adams",
    "team": "LA",
    "check": "non_injury",
@@ -65,13 +79,6 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "Brian Robinson",
-   "team": "ATL",
-   "check": "ir_longer_than_typical",
-   "detail": "Hamstring usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "Dontayvion Wicks",
    "team": "PHI",
    "check": "ir_longer_than_typical",
@@ -109,13 +116,6 @@
   {
    "name": "Terrance Ferguson",
    "team": "LA",
-   "check": "ir_longer_than_typical",
-   "detail": "Ankle usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Jeremiyah Love",
-   "team": "ARI",
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"

@@ -16,6 +16,13 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
+   "name": "TreVeyon Henderson",
+   "team": "NE",
+   "check": "ir_longer_than_typical",
+   "detail": "Illness usually 0\u20131 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Davante Adams",
    "team": "LA",
    "check": "non_injury",
@@ -104,13 +111,6 @@
    "team": "TEN",
    "check": "ir_longer_than_typical",
    "detail": "Shoulder usually 0\u20132 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "TreVeyon Henderson",
-   "team": "NE",
-   "check": "ir_longer_than_typical",
-   "detail": "Illness usually 0\u20131 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {

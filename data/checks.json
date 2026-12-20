@@ -9,13 +9,6 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "Brian Robinson",
-   "team": "ATL",
-   "check": "ir_longer_than_typical",
-   "detail": "Hamstring usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "TreVeyon Henderson",
    "team": "NE",
    "check": "ir_longer_than_typical",

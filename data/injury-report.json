@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 15,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-21T15:03:54Z",
+ "generated": "2026-12-21T22:35:48Z",
  "week_complete": false,
  "next_week": 15,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -107,7 +107,7 @@
     }
    ],
    "back": "Missed Week 15. Week 16 status TBD",
-   "pickup": "Raheim Sanders",
+   "pickup": "Dylan Sampson",
    "rank": 48,
    "dyn_rank": null,
    "source_date": "2026-12-18",
@@ -436,7 +436,7 @@
     }
    ],
    "back": "Week 15 game played. Week 16 status TBD",
-   "pickup": "Malachi Corley",
+   "pickup": "Tylan Wallace",
    "rank": 125,
    "dyn_rank": null,
    "source_date": "2026-12-18",

@@ -2,6 +2,13 @@
  "week": 15,
  "checks": [
   {
+   "name": "MarShawn Lloyd",
+   "team": "GB",
+   "check": "non_injury_news",
+   "detail": "Coach's Decision",
+   "action": "left off the report"
+  },
+  {
    "name": "Jeremiyah Love",
    "team": "ARI",
    "check": "ir_longer_than_typical",

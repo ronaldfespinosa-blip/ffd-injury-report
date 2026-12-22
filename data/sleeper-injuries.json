@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-21T10:03",
+ "fetched_et": "2026-12-22T11:42",
  "players": [
   {
    "id": "",
@@ -425,15 +425,6 @@
    "part": "Undisclosed"
   },
   {
-   "id": "",
-   "sleeper_id": "9501",
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "team": "NE",
-   "status": "Questionable",
-   "part": "Ankle"
-  },
-  {
    "id": "00-0028986",
    "sleeper_id": "1737",
    "name": "Case Keenum",
@@ -477,6 +468,15 @@
    "team": "ARI",
    "status": "Out",
    "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13349",
+   "name": "Eli Stowers",
+   "pos": "TE",
+   "team": "PHI",
+   "status": "Questionable",
+   "part": "Ankle"
   },
   {
    "id": "00-0033955",
@@ -630,6 +630,15 @@
    "team": "DEN",
    "status": "IR",
    "part": "Lower Body"
+  },
+  {
+   "id": "",
+   "sleeper_id": "8135",
+   "name": "Treylon Burks",
+   "pos": "WR",
+   "team": "WAS",
+   "status": "Doubtful",
+   "part": "Undisclosed"
   },
   {
    "id": "",
@@ -1065,15 +1074,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "11292",
-   "name": "Tommy DeVito",
-   "pos": "QB",
-   "team": "NE",
-   "status": "Questionable",
-   "part": "Ribs"
-  },
-  {
-   "id": "",
    "sleeper_id": "8002",
    "name": "Shane Buechele",
    "pos": "QB",
@@ -1114,8 +1114,8 @@
    "name": "Kameron Johnson",
    "pos": "WR",
    "team": "TB",
-   "status": "Questionable",
-   "part": "Leg"
+   "status": "Out",
+   "part": "Ankle"
   },
   {
    "id": "",
@@ -1197,6 +1197,15 @@
    "team": "SF",
    "status": "Out",
    "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "7204",
+   "name": "Reggie Gilliam",
+   "pos": "RB",
+   "team": "NE",
+   "status": "Questionable",
+   "part": "Wrist"
   },
   {
    "id": "",
@@ -1461,6 +1470,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "10218",
+   "name": "Xavier Hutchinson",
+   "pos": "WR",
+   "team": "HOU",
+   "status": "Questionable",
+   "part": "Hip"
+  },
+  {
+   "id": "",
    "sleeper_id": "11623",
    "name": "Jordan Whittington",
    "pos": "WR",
@@ -1575,6 +1593,15 @@
    "team": "HOU",
    "status": "IR",
    "part": "Knee - ACL"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13404",
+   "name": "Garrett Nussmeier",
+   "pos": "QB",
+   "team": "KC",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "00-0034798",
@@ -1708,8 +1735,17 @@
    "name": "Mason Rudolph",
    "pos": "QB",
    "team": "PIT",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Hamstring"
+  },
+  {
+   "id": "",
+   "sleeper_id": "9502",
+   "name": "Tank Dell",
+   "pos": "WR",
+   "team": "HOU",
+   "status": "Questionable",
+   "part": "Abdomen"
   },
   {
    "id": "",

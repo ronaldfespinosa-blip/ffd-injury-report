@@ -2,10 +2,24 @@
  "week": 16,
  "checks": [
   {
+   "name": "Jeremiyah Love",
+   "team": "ARI",
+   "check": "ir_longer_than_typical",
+   "detail": "Ankle usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Davante Adams",
    "team": "LA",
    "check": "ir_longer_than_typical",
    "detail": "Hamstring usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "TreVeyon Henderson",
+   "team": "NE",
+   "check": "ir_longer_than_typical",
+   "detail": "Illness usually 0\u20131 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
@@ -79,6 +93,13 @@
    "action": "no recovery note or re-injury risk"
   },
   {
+   "name": "Joe Milton III",
+   "team": "PHI",
+   "check": "ir_longer_than_typical",
+   "detail": "Ankle usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Michael Penix Jr.",
    "team": "ATL",
    "check": "ir_longer_than_typical",
@@ -93,22 +114,8 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "TreVeyon Henderson",
-   "team": "NE",
-   "check": "ir_longer_than_typical",
-   "detail": "Illness usually 0\u20131 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "Terrance Ferguson",
    "team": "LA",
-   "check": "ir_longer_than_typical",
-   "detail": "Ankle usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Jeremiyah Love",
-   "team": "ARI",
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"

@@ -93,13 +93,6 @@
    "action": "no recovery note or re-injury risk"
   },
   {
-   "name": "Joe Milton III",
-   "team": "PHI",
-   "check": "ir_longer_than_typical",
-   "detail": "Ankle usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "Michael Penix Jr.",
    "team": "ATL",
    "check": "ir_longer_than_typical",

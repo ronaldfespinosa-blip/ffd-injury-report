@@ -1,6 +1,15 @@
 {
- "fetched_et": "2026-12-24T13:41",
+ "fetched_et": "2026-12-25T13:41",
  "players": [
+  {
+   "id": "",
+   "sleeper_id": "6918",
+   "name": "Salvon Ahmed",
+   "pos": "RB",
+   "team": "CHI",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
   {
    "id": "",
    "sleeper_id": "11584",
@@ -72,15 +81,6 @@
    "team": "ATL",
    "status": "IR",
    "part": "Undisclosed"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13301",
-   "name": "Antonio Williams",
-   "pos": "WR",
-   "team": "WAS",
-   "status": "Questionable",
-   "part": "Knee"
   },
   {
    "id": "",
@@ -291,6 +291,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "8177",
+   "name": "Grant Calcaterra",
+   "pos": "TE",
+   "team": "PHI",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
    "sleeper_id": "8125",
    "name": "Calvin Austin III",
    "pos": "WR",
@@ -326,13 +335,13 @@
    "part": "Undisclosed"
   },
   {
-   "id": "",
-   "sleeper_id": "9501",
-   "name": "DeMario Douglas",
-   "pos": "WR",
-   "team": "NE",
-   "status": "Questionable",
-   "part": "Achilles"
+   "id": "00-0028986",
+   "sleeper_id": "1737",
+   "name": "Case Keenum",
+   "pos": "QB",
+   "team": "CHI",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -414,15 +423,6 @@
    "team": "NYJ",
    "status": "Questionable",
    "part": "Elbow"
-  },
-  {
-   "id": "",
-   "sleeper_id": "8167",
-   "name": "Christian Watson",
-   "pos": "WR",
-   "team": "GB",
-   "status": "Questionable",
-   "part": "Quadriceps"
   },
   {
    "id": "",
@@ -534,6 +534,24 @@
   },
   {
    "id": "",
+   "sleeper_id": "12504",
+   "name": "Kaleb Johnson",
+   "pos": "RB",
+   "team": "GB",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
+   "sleeper_id": "12474",
+   "name": "Woody Marks",
+   "pos": "RB",
+   "team": "HOU",
+   "status": "Questionable",
+   "part": "Ankle"
+  },
+  {
+   "id": "",
    "sleeper_id": "8206",
    "name": "Skylar Thompson",
    "pos": "QB",
@@ -619,7 +637,7 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "team": "BUF",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Thumb"
   },
   {
@@ -750,21 +768,21 @@
   },
   {
    "id": "",
-   "sleeper_id": "7523",
-   "name": "Trevor Lawrence",
-   "pos": "QB",
-   "team": "JAX",
-   "status": "Questionable",
-   "part": "Concussion"
-  },
-  {
-   "id": "",
    "sleeper_id": "12508",
    "name": "Jaxson Dart",
    "pos": "QB",
    "team": "NYG",
    "status": "IR",
    "part": "Knee - Meniscus"
+  },
+  {
+   "id": "00-0031484",
+   "sleeper_id": "3048",
+   "name": "Chris Manhertz",
+   "pos": "TE",
+   "team": "NYG",
+   "status": "Questionable",
+   "part": "Knee"
   },
   {
    "id": "",
@@ -783,15 +801,6 @@
    "team": "KC",
    "status": "IR",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "10219",
-   "name": "Chris Rodriguez Jr.",
-   "pos": "RB",
-   "team": "JAX",
-   "status": "Questionable",
-   "part": "Neck"
   },
   {
    "id": "",
@@ -853,7 +862,7 @@
    "name": "Jeremiyah Love",
    "pos": "RB",
    "team": "ARI",
-   "status": "IR",
+   "status": "Questionable",
    "part": "Ankle"
   },
   {
@@ -909,15 +918,6 @@
    "team": "NE",
    "status": "IR",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "6770",
-   "name": "Joe Burrow",
-   "pos": "QB",
-   "team": "CIN",
-   "status": "Questionable",
-   "part": "Undisclosed"
   },
   {
    "id": "",
@@ -1056,24 +1056,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "13281",
-   "name": "Jordyn Tyson",
-   "pos": "WR",
-   "team": "NO",
-   "status": "Questionable",
-   "part": "Knee"
-  },
-  {
-   "id": "00-0033526",
-   "sleeper_id": "4147",
-   "name": "Samaje Perine",
-   "pos": "RB",
-   "team": "CIN",
-   "status": "Questionable",
-   "part": "Hip"
-  },
-  {
-   "id": "",
    "sleeper_id": "13726",
    "name": "Camden Brown",
    "pos": "WR",
@@ -1097,15 +1079,6 @@
    "pos": "TE",
    "team": "CHI",
    "status": "IR",
-   "part": "Knee"
-  },
-  {
-   "id": "00-0031588",
-   "sleeper_id": "2449",
-   "name": "Stefon Diggs",
-   "pos": "WR",
-   "team": "WAS",
-   "status": "Questionable",
    "part": "Knee"
   },
   {
@@ -1208,15 +1181,6 @@
    "part": "Knee"
   },
   {
-   "id": "00-0033293",
-   "sleeper_id": "4199",
-   "name": "Aaron Jones Sr.",
-   "pos": "RB",
-   "team": "MIN",
-   "status": "Questionable",
-   "part": "Knee"
-  },
-  {
    "id": "00-0034775",
    "sleeper_id": "4950",
    "name": "Christian Kirk",
@@ -1224,6 +1188,15 @@
    "team": "SF",
    "status": "IR",
    "part": "Knee - Meniscus"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11646",
+   "name": "Jalen Coker",
+   "pos": "WR",
+   "team": "CAR",
+   "status": "Questionable",
+   "part": "Quadriceps"
   },
   {
    "id": "00-0033307",
@@ -1389,15 +1362,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "11762",
-   "name": "Anthony Gould",
-   "pos": "WR",
-   "team": "IND",
-   "status": "Questionable",
-   "part": "Knee"
-  },
-  {
-   "id": "",
    "sleeper_id": "13315",
    "name": "Dean Connors",
    "pos": "RB",
@@ -1501,7 +1465,7 @@
    "name": "Tank Dell",
    "pos": "WR",
    "team": "HOU",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Abdomen"
   },
   {
@@ -1559,31 +1523,13 @@
    "part": "Personal"
   },
   {
-   "id": "00-0035700",
-   "sleeper_id": "5850",
-   "name": "Josh Jacobs",
-   "pos": "RB",
-   "team": "GB",
-   "status": "Questionable",
-   "part": "Illness"
-  },
-  {
    "id": "",
    "sleeper_id": "9753",
    "name": "Zach Charbonnet",
    "pos": "RB",
    "team": "SEA",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Concussion"
-  },
-  {
-   "id": "",
-   "sleeper_id": "11604",
-   "name": "Brock Bowers",
-   "pos": "TE",
-   "team": "LV",
-   "status": "Questionable",
-   "part": "Ankle"
   },
   {
    "id": "00-0035544",
@@ -1602,15 +1548,6 @@
    "team": "MIA",
    "status": "Questionable",
    "part": "Shoulder"
-  },
-  {
-   "id": "00-0033885",
-   "sleeper_id": "4033",
-   "name": "David Njoku",
-   "pos": "TE",
-   "team": "LAC",
-   "status": "Questionable",
-   "part": "Foot"
   },
   {
    "id": "",

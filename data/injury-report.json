@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 16,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-25T10:23:36Z",
+ "generated": "2026-12-25T18:41:13Z",
  "week_complete": false,
  "next_week": 16,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -531,6 +531,64 @@
    "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
    "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
    "changed": "2026-12-24T05:14-05:00"
+  },
+  {
+   "name": "Woody Marks",
+   "pos": "RB",
+   "team": "HOU",
+   "status": "Practicing",
+   "condition": "Fair",
+   "injury": "Ankle",
+   "practice": "",
+   "practice_code": "",
+   "trail": [],
+   "back": "Hurt Week 16. Week 17 status TBD",
+   "pickup": "British Brooks",
+   "rank": 72,
+   "dyn_rank": 176,
+   "source_date": "2026-12-25",
+   "source_label": "Reported by Friday",
+   "news": true,
+   "typical": "0\u20133 games",
+   "reinjury": "Moderate",
+   "note": "Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
+   "evidence": "study",
+   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "changed": "2026-12-25T13:41-05:00"
+  },
+  {
+   "name": "Jeremiyah Love",
+   "pos": "RB",
+   "team": "ARI",
+   "status": "Practicing",
+   "condition": "Fair",
+   "injury": "Ankle",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Wed",
+     "s": "LP"
+    },
+    {
+     "d": "Thu",
+     "s": "LP"
+    }
+   ],
+   "back": "Status due Fri",
+   "pickup": "Tyler Allgeier",
+   "rank": 84,
+   "dyn_rank": null,
+   "source_date": "2026-12-24",
+   "source_label": "Thursday\u2019s practice report",
+   "typical": "0\u20133 games",
+   "reinjury": "Moderate",
+   "note": "Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
+   "evidence": "study",
+   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "changed": "2026-12-25T13:41-05:00"
   },
   {
    "name": "Trevor Lawrence",
@@ -1510,39 +1568,6 @@
    "changed": "2026-12-11T18:21-05:00"
   },
   {
-   "name": "Jeremiyah Love",
-   "pos": "RB",
-   "team": "ARI",
-   "status": "IR",
-   "condition": "Critical",
-   "injury": "Ankle",
-   "practice": "",
-   "practice_code": "",
-   "trail": [
-    {
-     "d": "Wed",
-     "s": "LP"
-    },
-    {
-     "d": "Thu",
-     "s": "LP"
-    }
-   ],
-   "back": "Eligible Week 13",
-   "pickup": "",
-   "rank": 84,
-   "dyn_rank": 23,
-   "source_date": null,
-   "source_label": "",
-   "typical": "IR: 4+ games",
-   "reinjury": "Moderate",
-   "note": "He's on IR, so he's out at least four games. That's longer than a typical ankle injury, so expect more than the routine version. Routine case: Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
-   "evidence": "study",
-   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
-   "changed": null
-  },
-  {
    "name": "Kenny Gainwell",
    "pos": "RB",
    "team": "TB",
@@ -2306,6 +2331,32 @@
   }
  ],
  "recent_changes": [
+  {
+   "at": "2026-12-25T13:41-05:00",
+   "name": "Woody Marks",
+   "team": "HOU",
+   "pos": "RB",
+   "rank": 72,
+   "kind": "added",
+   "from": null,
+   "to": "Practicing",
+   "injury": "Ankle",
+   "news": true,
+   "week": 16
+  },
+  {
+   "at": "2026-12-25T13:41-05:00",
+   "name": "Jeremiyah Love",
+   "team": "ARI",
+   "pos": "RB",
+   "rank": 84,
+   "kind": "status",
+   "from": "IR",
+   "to": "Practicing",
+   "injury": "Ankle",
+   "news": false,
+   "week": 16
+  },
   {
    "at": "2026-12-25T05:23-05:00",
    "name": "Amon-Ra St. Brown",
@@ -3313,32 +3364,6 @@
    "team": "LV",
    "pos": "TE",
    "rank": 17,
-   "kind": "status",
-   "from": "Practicing",
-   "to": "Cleared",
-   "injury": "Ankle",
-   "news": false,
-   "week": 15
-  },
-  {
-   "at": "2026-12-19T00:03-05:00",
-   "name": "Kyren Williams",
-   "team": "LA",
-   "pos": "RB",
-   "rank": 19,
-   "kind": "status",
-   "from": "Practicing",
-   "to": "Cleared",
-   "injury": "Toe",
-   "news": false,
-   "week": 15
-  },
-  {
-   "at": "2026-12-19T00:03-05:00",
-   "name": "Jaylen Waddle",
-   "team": "DEN",
-   "pos": "WR",
-   "rank": 27,
    "kind": "status",
    "from": "Practicing",
    "to": "Cleared",

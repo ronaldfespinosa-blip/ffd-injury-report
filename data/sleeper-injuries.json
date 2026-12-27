@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-26T12:38",
+ "fetched_et": "2026-12-27T08:07",
  "players": [
   {
    "id": "",
@@ -90,6 +90,15 @@
    "team": "PHI",
    "status": "IR",
    "part": "Ankle"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13418",
+   "name": "Robert Henry Jr.",
+   "pos": "RB",
+   "team": "WAS",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -225,6 +234,15 @@
    "team": "CIN",
    "status": "IR",
    "part": "Knee - ACL"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13557",
+   "name": "Athan Kaliakmanis",
+   "pos": "QB",
+   "team": "WAS",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -758,15 +776,6 @@
    "part": "Knee - Meniscus"
   },
   {
-   "id": "00-0031484",
-   "sleeper_id": "3048",
-   "name": "Chris Manhertz",
-   "pos": "TE",
-   "team": "NYG",
-   "status": "Questionable",
-   "part": "Knee"
-  },
-  {
    "id": "",
    "sleeper_id": "8227",
    "name": "Teagan Quitoriano",
@@ -801,6 +810,15 @@
    "team": "BUF",
    "status": "Questionable",
    "part": "Knee"
+  },
+  {
+   "id": "",
+   "sleeper_id": "12775",
+   "name": "Max Brosmer",
+   "pos": "QB",
+   "team": "MIN",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -858,11 +876,20 @@
   },
   {
    "id": "",
+   "sleeper_id": "8002",
+   "name": "Shane Buechele",
+   "pos": "QB",
+   "team": "IND",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
    "sleeper_id": "8207",
    "name": "Tyler Goodson",
    "pos": "RB",
    "team": "DAL",
-   "status": "IR",
+   "status": "Questionable",
    "part": "Knee - ACL + MCL"
   },
   {
@@ -882,6 +909,15 @@
    "team": "NE",
    "status": "IR",
    "part": "Knee"
+  },
+  {
+   "id": "",
+   "sleeper_id": "9229",
+   "name": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "team": "IND",
+   "status": "Questionable",
+   "part": "Arm"
   },
   {
    "id": "",
@@ -943,7 +979,7 @@
    "name": "Darnell Mooney",
    "pos": "WR",
    "team": "NYG",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Knee"
   },
   {
@@ -961,7 +997,7 @@
    "name": "Reggie Gilliam",
    "pos": "RB",
    "team": "NE",
-   "status": "Out",
+   "status": "IR",
    "part": "Wrist"
   },
   {
@@ -1033,7 +1069,7 @@
    "name": "Camden Brown",
    "pos": "WR",
    "team": "DAL",
-   "status": "Out",
+   "status": "IR",
    "part": "Collarbone"
   },
   {
@@ -1235,6 +1271,15 @@
    "part": "Knee"
   },
   {
+   "id": "00-0032950",
+   "sleeper_id": "3161",
+   "name": "Carson Wentz",
+   "pos": "QB",
+   "team": "MIN",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
    "id": "",
    "sleeper_id": "12705",
    "name": "Graham Mertz",
@@ -1294,7 +1339,7 @@
    "name": "Chase Brown",
    "pos": "RB",
    "team": "CIN",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Ankle"
   },
   {
@@ -1303,7 +1348,7 @@
    "name": "Colbie Young",
    "pos": "WR",
    "team": "CIN",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Ribs"
   },
   {
@@ -1357,7 +1402,7 @@
    "name": "Brandon Aiyuk",
    "pos": "WR",
    "team": "WAS",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Lower Body"
   },
   {
@@ -1521,6 +1566,15 @@
    "team": "CHI",
    "status": "IR",
    "part": "Knee - ACL"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11911",
+   "name": "Jeshaun Jones",
+   "pos": "WR",
+   "team": "MIN",
+   "status": "Out",
+   "part": "Coach's Decision"
   },
   {
    "id": "",

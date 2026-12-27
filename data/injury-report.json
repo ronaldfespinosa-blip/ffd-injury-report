@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 16,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-26T21:44:45Z",
+ "generated": "2026-12-27T05:37:56Z",
  "week_complete": false,
  "next_week": 16,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -323,7 +323,7 @@
      "s": "FP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "Samaje Perine",
    "rank": 9,
    "dyn_rank": null,
@@ -335,6 +335,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-25T05:23-05:00"
   },
   {
@@ -553,72 +554,6 @@
    "changed": "2026-12-24T05:14-05:00"
   },
   {
-   "name": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "team": "DET",
-   "status": "Practicing",
-   "condition": "Fair",
-   "injury": "Ribs",
-   "practice": "Limited Participation in Practice",
-   "practice_code": "LP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "DNP"
-    },
-    {
-     "d": "Fri",
-     "s": "LP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Tay Martin",
-   "rank": 6,
-   "dyn_rank": null,
-   "source_date": "2026-12-25",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20132 games",
-   "reinjury": "Low",
-   "note": "Rib injuries are painful but often played through with a flak jacket. Pec tears go to IR.",
-   "evidence": "estimate",
-   "source": "",
-   "source_url": "",
-   "changed": "2026-12-26T04:50-05:00"
-  },
-  {
-   "name": "Cam Skattebo",
-   "pos": "RB",
-   "team": "NYG",
-   "status": "Practicing",
-   "condition": "Good",
-   "injury": "Illness",
-   "practice": "Full Participation in Practice",
-   "practice_code": "FP",
-   "trail": [
-    {
-     "d": "Thu",
-     "s": "FP"
-    },
-    {
-     "d": "Fri",
-     "s": "FP"
-    }
-   ],
-   "back": "Status due Sat",
-   "pickup": "Tyrone Tracy Jr.",
-   "rank": 39,
-   "dyn_rank": null,
-   "source_date": "2026-12-25",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20131 games",
-   "reinjury": "Low",
-   "note": "Most illnesses cost a practice or two, rarely a game.",
-   "evidence": "estimate",
-   "source": "",
-   "source_url": "",
-   "changed": "2026-12-25T05:23-05:00"
-  },
-  {
    "name": "DJ Moore",
    "pos": "WR",
    "team": "BUF",
@@ -719,37 +654,41 @@
    "changed": "2026-12-26T12:38-05:00"
   },
   {
-   "name": "Isiah Pacheco",
-   "pos": "RB",
+   "name": "Amon-Ra St. Brown",
+   "pos": "WR",
    "team": "DET",
-   "status": "Practicing",
-   "condition": "Fair",
-   "injury": "Ankle",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Ribs",
    "practice": "Limited Participation in Practice",
    "practice_code": "LP",
    "trail": [
     {
      "d": "Thu",
-     "s": "LP"
+     "s": "DNP"
     },
     {
      "d": "Fri",
      "s": "LP"
+    },
+    {
+     "d": "Sat",
+     "s": "LP"
     }
    ],
-   "back": "Status due Sat",
-   "pickup": "Jacob Saylors",
-   "rank": 200,
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 6,
    "dyn_rank": null,
-   "source_date": "2026-12-25",
-   "source_label": "Friday\u2019s practice report",
-   "typical": "0\u20133 games",
-   "reinjury": "Moderate",
-   "note": "Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
-   "evidence": "study",
-   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
-   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
-   "changed": "2026-12-25T05:23-05:00"
+   "source_date": "2026-12-26",
+   "source_label": "Saturday\u2019s final Week 16 report",
+   "typical": "\u2014",
+   "reinjury": "Low",
+   "note": "Rib injuries are painful but often played through with a flak jacket. Pec tears go to IR.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-27T00:37-05:00"
   },
   {
    "name": "Brock Bowers",
@@ -848,7 +787,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 31,
    "dyn_rank": null,
@@ -860,6 +799,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-25T05:23-05:00"
   },
   {
@@ -885,7 +825,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 35,
    "dyn_rank": null,
@@ -897,6 +837,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-25T05:23-05:00"
   },
   {
@@ -932,6 +873,43 @@
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
    "game_played": true,
    "changed": "2026-12-24T05:14-05:00"
+  },
+  {
+   "name": "Cam Skattebo",
+   "pos": "RB",
+   "team": "NYG",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Illness",
+   "practice": "Full Participation in Practice",
+   "practice_code": "FP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "FP"
+    },
+    {
+     "d": "Fri",
+     "s": "FP"
+    },
+    {
+     "d": "Sat",
+     "s": "FP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 39,
+   "dyn_rank": null,
+   "source_date": "2026-12-26",
+   "source_label": "Saturday\u2019s final Week 16 report",
+   "typical": "\u2014",
+   "reinjury": "Low",
+   "note": "Most illnesses cost a practice or two, rarely a game.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-27T00:37-05:00"
   },
   {
    "name": "Christian Watson",
@@ -1135,7 +1113,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 56,
    "dyn_rank": null,
@@ -1147,6 +1125,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-25T05:23-05:00"
   },
   {
@@ -1354,7 +1333,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 88,
    "dyn_rank": null,
@@ -1366,6 +1345,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-25T05:23-05:00"
   },
   {
@@ -1607,7 +1587,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 179,
    "dyn_rank": null,
@@ -1619,6 +1599,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-25T05:23-05:00"
   },
   {
@@ -1657,6 +1638,43 @@
    "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
    "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
    "changed": "2026-12-26T04:50-05:00"
+  },
+  {
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "team": "DET",
+   "status": "Cleared",
+   "condition": "Good",
+   "injury": "Ankle",
+   "practice": "Limited Participation in Practice",
+   "practice_code": "LP",
+   "trail": [
+    {
+     "d": "Thu",
+     "s": "LP"
+    },
+    {
+     "d": "Fri",
+     "s": "LP"
+    },
+    {
+     "d": "Sat",
+     "s": "LP"
+    }
+   ],
+   "back": "Expected to play",
+   "pickup": "",
+   "rank": 200,
+   "dyn_rank": null,
+   "source_date": "2026-12-26",
+   "source_label": "Saturday\u2019s final Week 16 report",
+   "typical": "\u2014",
+   "reinjury": "Moderate",
+   "note": "Low ankle sprains often cost 0-1 games. High ankle sprains averaged about two weeks in NFL data and can run much longer.",
+   "evidence": "study",
+   "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
+   "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "changed": "2026-12-27T00:37-05:00"
   },
   {
    "name": "Saquon Barkley",
@@ -2531,6 +2549,45 @@
   }
  ],
  "recent_changes": [
+  {
+   "at": "2026-12-27T00:37-05:00",
+   "name": "Amon-Ra St. Brown",
+   "team": "DET",
+   "pos": "WR",
+   "rank": 6,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Ribs",
+   "news": false,
+   "week": 16
+  },
+  {
+   "at": "2026-12-27T00:37-05:00",
+   "name": "Cam Skattebo",
+   "team": "NYG",
+   "pos": "RB",
+   "rank": 39,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Illness",
+   "news": false,
+   "week": 16
+  },
+  {
+   "at": "2026-12-27T00:37-05:00",
+   "name": "Isiah Pacheco",
+   "team": "DET",
+   "pos": "RB",
+   "rank": 200,
+   "kind": "status",
+   "from": "Practicing",
+   "to": "Cleared",
+   "injury": "Ankle",
+   "news": false,
+   "week": 16
+  },
   {
    "at": "2026-12-26T12:38-05:00",
    "name": "DJ Moore",
@@ -3529,45 +3586,6 @@
    "from": "Practicing",
    "to": "Questionable",
    "injury": "Abdomen",
-   "news": false,
-   "week": 16
-  },
-  {
-   "at": "2026-12-23T08:40-05:00",
-   "name": "Aaron Jones",
-   "team": "MIN",
-   "pos": "RB",
-   "rank": 35,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Knee",
-   "news": false,
-   "week": 16
-  },
-  {
-   "at": "2026-12-23T08:40-05:00",
-   "name": "Christian Watson",
-   "team": "GB",
-   "pos": "WR",
-   "rank": 40,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Quadricep",
-   "news": false,
-   "week": 16
-  },
-  {
-   "at": "2026-12-23T08:40-05:00",
-   "name": "Stefon Diggs",
-   "team": "WAS",
-   "pos": "WR",
-   "rank": 88,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Knee",
    "news": false,
    "week": 16
   }

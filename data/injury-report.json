@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 16,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-28T01:01:12Z",
+ "generated": "2026-12-28T11:18:20Z",
  "week_complete": false,
  "next_week": 16,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -30,7 +30,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Brian Robinson Jr.",
    "rank": 2,
    "dyn_rank": null,
@@ -42,6 +42,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -67,7 +68,7 @@
      "s": "LP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Chris Blair",
    "rank": 15,
    "dyn_rank": null,
@@ -79,6 +80,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -104,7 +106,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "",
    "rank": 37,
    "dyn_rank": null,
@@ -116,6 +118,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -141,7 +144,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Calvin Ridley",
    "rank": 87,
    "dyn_rank": null,
@@ -153,6 +156,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -212,7 +216,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Spencer Rattler",
    "rank": 128,
    "dyn_rank": null,
@@ -224,6 +228,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -249,7 +254,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Jordan Watkins",
    "rank": 158,
    "dyn_rank": null,
@@ -261,6 +266,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -286,7 +292,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Luke Grimm",
    "rank": 176,
    "dyn_rank": null,
@@ -298,6 +304,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -323,7 +330,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Out Week 16",
+   "back": "Missed Week 16. Week 17 status TBD",
    "pickup": "Darnell Washington",
    "rank": 183,
    "dyn_rank": null,
@@ -335,6 +342,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-27T08:07-05:00"
   },
   {
@@ -435,7 +443,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "Corey Kiner",
    "rank": 60,
    "dyn_rank": null,
@@ -447,6 +455,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -468,7 +477,7 @@
      "s": "DNP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "David Moore",
    "rank": 93,
    "dyn_rank": null,
@@ -480,6 +489,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -505,7 +515,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "Behren Morton",
    "rank": 134,
    "dyn_rank": null,
@@ -517,6 +527,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -542,7 +553,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "Greg Desrosiers Jr.",
    "rank": 181,
    "dyn_rank": null,
@@ -554,6 +565,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -750,7 +762,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 17,
    "dyn_rank": null,
@@ -762,6 +774,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -787,7 +800,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 29,
    "dyn_rank": null,
@@ -799,6 +812,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1005,7 +1019,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 45,
    "dyn_rank": null,
@@ -1017,6 +1031,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1076,7 +1091,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 51,
    "dyn_rank": null,
@@ -1088,6 +1103,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1113,7 +1129,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 53,
    "dyn_rank": null,
@@ -1125,6 +1141,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1188,7 +1205,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 57,
    "dyn_rank": null,
@@ -1200,6 +1217,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1225,7 +1243,7 @@
      "s": "LP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 68,
    "dyn_rank": null,
@@ -1237,6 +1255,7 @@
    "evidence": "study",
    "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
    "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1296,7 +1315,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 84,
    "dyn_rank": null,
@@ -1308,6 +1327,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1333,7 +1353,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 86,
    "dyn_rank": null,
@@ -1345,6 +1365,7 @@
    "evidence": "study",
    "source": "Return to Full Participation Following Concussion in the NFL, 2015-2020 (Clin J Sport Med 2022)",
    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36315827/",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1408,7 +1429,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 96,
    "dyn_rank": null,
@@ -1420,6 +1441,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1445,7 +1467,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 97,
    "dyn_rank": null,
@@ -1457,6 +1479,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1516,7 +1539,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 122,
    "dyn_rank": null,
@@ -1528,6 +1551,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1587,7 +1611,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 131,
    "dyn_rank": null,
@@ -1599,6 +1623,7 @@
    "evidence": "study",
    "source": "Dr. Matthew Matava, NFL Physicians Society (NFL.com)",
    "source_url": "https://www.nfl.com/news/rams-physician-explains-differences-among-knee-injuries-0ap3000000393135",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {
@@ -1662,7 +1687,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 187,
    "dyn_rank": null,
@@ -1674,6 +1699,7 @@
    "evidence": "study",
    "source": "Midfoot sprains in the National Football League (Am J Sports Med 2014)",
    "source_url": "https://vivo.weill.cornell.edu/display/pubid25490010",
+   "game_played": true,
    "changed": "2026-12-26T04:50-05:00"
   },
   {

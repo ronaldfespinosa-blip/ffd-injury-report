@@ -2,9 +2,9 @@
  "season": 2026,
  "week": 16,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-28T22:22:30Z",
- "week_complete": false,
- "next_week": 16,
+ "generated": "2026-12-29T06:59:37Z",
+ "week_complete": true,
+ "next_week": 17,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
  "players": [
   {
@@ -368,7 +368,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "Tay Martin",
    "rank": 6,
    "dyn_rank": null,
@@ -380,6 +380,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-27T08:07-05:00"
   },
   {
@@ -625,7 +626,7 @@
      "s": "LP"
     }
    ],
-   "back": "Game-time call",
+   "back": "Week 16 game played. Week 17 status TBD",
    "pickup": "Jacob Saylors",
    "rank": 200,
    "dyn_rank": null,
@@ -637,6 +638,7 @@
    "evidence": "study",
    "source": "Syndesmotic ankle injuries in NFL and NHL athletes (PMC8822069)",
    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8822069/",
+   "game_played": true,
    "changed": "2026-12-27T08:07-05:00"
   },
   {
@@ -1048,7 +1050,7 @@
      "s": "FP"
     }
    ],
-   "back": "Expected to play",
+   "back": "Cleared for Week 16",
    "pickup": "",
    "rank": 39,
    "dyn_rank": null,
@@ -1060,6 +1062,7 @@
    "evidence": "estimate",
    "source": "",
    "source_url": "",
+   "game_played": true,
    "changed": "2026-12-27T00:37-05:00"
   },
   {

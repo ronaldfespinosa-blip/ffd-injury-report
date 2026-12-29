@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-28T17:22",
+ "fetched_et": "2026-12-29T12:12",
  "players": [
   {
    "id": "",
@@ -173,6 +173,15 @@
    "part": "Illness"
   },
   {
+   "id": "",
+   "sleeper_id": "12535",
+   "name": "Isaac TeSlaa",
+   "pos": "WR",
+   "team": "DET",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
    "id": "00-0030565",
    "sleeper_id": "1373",
    "name": "Geno Smith",
@@ -295,7 +304,7 @@
    "name": "Isiah Pacheco",
    "pos": "RB",
    "team": "DET",
-   "status": "Questionable",
+   "status": "Out",
    "part": "Ankle"
   },
   {
@@ -894,6 +903,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "11565",
+   "name": "J.J. McCarthy",
+   "pos": "QB",
+   "team": "NYG",
+   "status": "Questionable",
+   "part": "Hand"
+  },
+  {
+   "id": "",
    "sleeper_id": "13392",
    "name": "Jeff Caldwell",
    "pos": "WR",
@@ -1002,6 +1020,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "12715",
+   "name": "Thomas Fidone II",
+   "pos": "TE",
+   "team": "NYG",
+   "status": "Out",
+   "part": "Coach's Decision"
+  },
+  {
+   "id": "",
    "sleeper_id": "9229",
    "name": "Anthony Richardson Sr.",
    "pos": "QB",
@@ -1035,6 +1062,15 @@
    "team": "CHI",
    "status": "IR",
    "part": "Wrist"
+  },
+  {
+   "id": "",
+   "sleeper_id": "9221",
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "status": "Questionable",
+   "part": "Hip"
   },
   {
    "id": "",
@@ -1173,21 +1209,21 @@
   },
   {
    "id": "",
-   "sleeper_id": "7547",
-   "name": "Amon-Ra St. Brown",
-   "pos": "WR",
-   "team": "DET",
-   "status": "Questionable",
-   "part": "Ribs"
-  },
-  {
-   "id": "",
    "sleeper_id": "9481",
    "name": "Luke Musgrave",
    "pos": "TE",
    "team": "GB",
    "status": "PUP",
    "part": "Undisclosed"
+  },
+  {
+   "id": "00-0033526",
+   "sleeper_id": "4147",
+   "name": "Samaje Perine",
+   "pos": "RB",
+   "team": "CIN",
+   "status": "Questionable",
+   "part": "Knee"
   },
   {
    "id": "",
@@ -1332,15 +1368,6 @@
    "team": "PHI",
    "status": "Out",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "11186",
-   "name": "Carlos Washington Jr.",
-   "pos": "RB",
-   "team": "MIA",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",

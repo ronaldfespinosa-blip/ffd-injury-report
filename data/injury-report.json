@@ -2,7 +2,7 @@
  "season": 2026,
  "week": 16,
  "rank_source": "Doc's Top 200",
- "generated": "2026-12-29T06:59:37Z",
+ "generated": "2026-12-29T17:12:15Z",
  "week_complete": true,
  "next_week": 17,
  "sources": "Official NFL injury reports, rosters, depth charts and schedule via nflverse; post-game injury news via Sleeper; FantasyPros consensus rankings via DynastyProcess; return timelines from data/return-timelines.json",
@@ -293,7 +293,7 @@
     }
    ],
    "back": "Missed Week 16. Week 17 status TBD",
-   "pickup": "Luke Grimm",
+   "pickup": "Brenen Thompson",
    "rank": 176,
    "dyn_rank": null,
    "source_date": "2026-12-25",
@@ -479,7 +479,7 @@
     }
    ],
    "back": "Week 16 game played. Week 17 status TBD",
-   "pickup": "David Moore",
+   "pickup": "Xavier Legette",
    "rank": 93,
    "dyn_rank": null,
    "source_date": "2026-12-25",
@@ -642,6 +642,31 @@
    "changed": "2026-12-27T08:07-05:00"
   },
   {
+   "name": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "status": "Practicing",
+   "condition": "Fair",
+   "injury": "Hip",
+   "practice": "",
+   "practice_code": "",
+   "trail": [],
+   "back": "Hurt Week 16. Week 17 status TBD",
+   "pickup": "",
+   "rank": 1,
+   "dyn_rank": 4,
+   "source_date": "2026-12-29",
+   "source_label": "Reported by Tuesday",
+   "news": true,
+   "typical": "0\u20132 games",
+   "reinjury": "Moderate",
+   "note": "Trunk and hip injuries are usually played through, but they can cap snaps.",
+   "evidence": "estimate",
+   "source": "",
+   "source_url": "",
+   "changed": "2026-12-29T12:12-05:00"
+  },
+  {
    "name": "CeeDee Lamb",
    "pos": "WR",
    "team": "DAL",
@@ -752,7 +777,7 @@
    "practice_code": "",
    "trail": [],
    "back": "Hurt Week 16. Week 17 status TBD",
-   "pickup": "",
+   "pickup": "Zach Davidson",
    "rank": 101,
    "dyn_rank": 79,
    "source_date": "2026-12-26",
@@ -2679,6 +2704,19 @@
  ],
  "recent_changes": [
   {
+   "at": "2026-12-29T12:12-05:00",
+   "name": "Jahmyr Gibbs",
+   "team": "DET",
+   "pos": "RB",
+   "rank": 1,
+   "kind": "added",
+   "from": null,
+   "to": "Practicing",
+   "injury": "Hip",
+   "news": true,
+   "week": 16
+  },
+  {
    "at": "2026-12-28T17:22-05:00",
    "name": "CeeDee Lamb",
    "team": "DAL",
@@ -3702,19 +3740,6 @@
    "from": null,
    "to": "Practicing",
    "injury": "Shoulder",
-   "news": false,
-   "week": 16
-  },
-  {
-   "at": "2026-12-24T05:14-05:00",
-   "name": "Jordyn Tyson",
-   "team": "NO",
-   "pos": "WR",
-   "rank": 131,
-   "kind": "added",
-   "from": null,
-   "to": "Practicing",
-   "injury": "Knee",
    "news": false,
    "week": 16
   }

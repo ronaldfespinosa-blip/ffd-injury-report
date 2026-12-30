@@ -1,18 +1,11 @@
 {
- "week": 16,
+ "week": 17,
  "checks": [
   {
    "name": "Davante Adams",
    "team": "LA",
    "check": "ir_longer_than_typical",
    "detail": "Hamstring usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "TreVeyon Henderson",
-   "team": "NE",
-   "check": "ir_longer_than_typical",
-   "detail": "Illness usually 0\u20131 games",
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
@@ -100,6 +93,13 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
+   "name": "TreVeyon Henderson",
+   "team": "NE",
+   "check": "ir_longer_than_typical",
+   "detail": "Illness usually 0\u20131 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Terrance Ferguson",
    "team": "LA",
    "check": "ir_longer_than_typical",
@@ -112,13 +112,6 @@
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "Dalton Kincaid",
-   "team": "BUF",
-   "check": "unmatched_label",
-   "detail": "Leg",
-   "action": "generic note; add it to return-timelines.json"
   }
  ]
 }

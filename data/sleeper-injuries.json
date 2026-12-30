@@ -1,15 +1,6 @@
 {
- "fetched_et": "2026-12-29T12:12",
+ "fetched_et": "2026-12-30T09:18",
  "players": [
-  {
-   "id": "",
-   "sleeper_id": "6918",
-   "name": "Salvon Ahmed",
-   "pos": "RB",
-   "team": "CHI",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
   {
    "id": "",
    "sleeper_id": "6786",
@@ -27,15 +18,6 @@
    "team": "TB",
    "status": "Out",
    "part": "Personal"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13302",
-   "name": "Adam Randall",
-   "pos": "RB",
-   "team": "BAL",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -111,15 +93,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "13418",
-   "name": "Robert Henry Jr.",
-   "pos": "RB",
-   "team": "WAS",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "11610",
    "name": "Malik Washington",
    "pos": "WR",
@@ -173,22 +146,13 @@
    "part": "Illness"
   },
   {
-   "id": "",
-   "sleeper_id": "12535",
-   "name": "Isaac TeSlaa",
-   "pos": "WR",
-   "team": "DET",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "00-0030565",
    "sleeper_id": "1373",
    "name": "Geno Smith",
    "pos": "QB",
    "team": "NYJ",
-   "status": "Out",
-   "part": "Knee"
+   "status": "Questionable",
+   "part": "Knee - MCL"
   },
   {
    "id": "",
@@ -209,15 +173,6 @@
    "part": "Knee"
   },
   {
-   "id": "00-0035100",
-   "sleeper_id": "6111",
-   "name": "Jake Browning",
-   "pos": "QB",
-   "team": "LAC",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "",
    "sleeper_id": "11273",
    "name": "Ben VanSumeren",
@@ -225,15 +180,6 @@
    "team": "KC",
    "status": "IR",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "7583",
-   "name": "Sam Ehlinger",
-   "pos": "QB",
-   "team": "DEN",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -272,24 +218,6 @@
    "part": "Knee - ACL"
   },
   {
-   "id": "00-0033662",
-   "sleeper_id": "4574",
-   "name": "Cooper Rush",
-   "pos": "QB",
-   "team": "PIT",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13557",
-   "name": "Athan Kaliakmanis",
-   "pos": "QB",
-   "team": "WAS",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "",
    "sleeper_id": "10220",
    "name": "Will Mallory",
@@ -304,7 +232,7 @@
    "name": "Isiah Pacheco",
    "pos": "RB",
    "team": "DET",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Ankle"
   },
   {
@@ -345,15 +273,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "8177",
-   "name": "Grant Calcaterra",
-   "pos": "TE",
-   "team": "PHI",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "8125",
    "name": "Calvin Austin III",
    "pos": "WR",
@@ -389,15 +308,6 @@
    "part": "Undisclosed"
   },
   {
-   "id": "00-0028986",
-   "sleeper_id": "1737",
-   "name": "Case Keenum",
-   "pos": "QB",
-   "team": "CHI",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "",
    "sleeper_id": "9486",
    "name": "Dontayvion Wicks",
@@ -425,15 +335,6 @@
    "part": "Thumb"
   },
   {
-   "id": "",
-   "sleeper_id": "13428",
-   "name": "Joey Aguilar",
-   "pos": "QB",
-   "team": "ARI",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "00-0033955",
    "sleeper_id": "4219",
    "name": "Jeremy McNichols",
@@ -457,7 +358,7 @@
    "name": "Deebo Samuel Sr.",
    "pos": "WR",
    "team": "SF",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Shoulder"
   },
   {
@@ -484,7 +385,7 @@
    "name": "Tre' Harris",
    "pos": "WR",
    "team": "LAC",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Back"
   },
   {
@@ -516,15 +417,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "13292",
-   "name": "Lake McRee",
-   "pos": "TE",
-   "team": "ARI",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "12487",
    "name": "Terrance Ferguson",
    "pos": "TE",
@@ -540,15 +432,6 @@
    "team": "MIN",
    "status": "IR",
    "part": "Biceps"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13603",
-   "name": "Gregory Desrosiers",
-   "pos": "RB",
-   "team": "LAC",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -592,7 +475,7 @@
    "name": "Treylon Burks",
    "pos": "WR",
    "team": "WAS",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Quadriceps"
   },
   {
@@ -603,33 +486,6 @@
    "team": "GB",
    "status": "IR",
    "part": "Knee - MCL"
-  },
-  {
-   "id": "",
-   "sleeper_id": "8146",
-   "name": "Garrett Wilson",
-   "pos": "WR",
-   "team": "NYJ",
-   "status": "Questionable",
-   "part": "Hand"
-  },
-  {
-   "id": "",
-   "sleeper_id": "12504",
-   "name": "Kaleb Johnson",
-   "pos": "RB",
-   "team": "GB",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "12474",
-   "name": "Woody Marks",
-   "pos": "RB",
-   "team": "HOU",
-   "status": "Questionable",
-   "part": "Ankle"
   },
   {
    "id": "",
@@ -650,30 +506,12 @@
    "part": "Hamstring"
   },
   {
-   "id": "",
-   "sleeper_id": "13415",
-   "name": "Haynes King",
-   "pos": "QB",
-   "team": "CAR",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "00-0035282",
-   "sleeper_id": "6185",
-   "name": "Easton Stick",
-   "pos": "QB",
-   "team": "TB",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "00-0031408",
    "sleeper_id": "2216",
    "name": "Mike Evans",
    "pos": "WR",
    "team": "SF",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Achilles"
   },
   {
@@ -696,39 +534,12 @@
   },
   {
    "id": "",
-   "sleeper_id": "13423",
-   "name": "Eli Heidenreich",
-   "pos": "RB",
-   "team": "PIT",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "8861",
    "name": "Irvin Charles",
    "pos": "WR",
    "team": "SEA",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Ribs"
-  },
-  {
-   "id": "00-0033375",
-   "sleeper_id": "4351",
-   "name": "Tim Patrick",
-   "pos": "WR",
-   "team": "NYJ",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "9220",
-   "name": "Evan Hull",
-   "pos": "RB",
-   "team": "ARI",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -763,7 +574,7 @@
    "name": "Keleki Latu",
    "pos": "TE",
    "team": "BUF",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Thumb"
   },
   {
@@ -781,7 +592,7 @@
    "name": "Will Shipley",
    "pos": "RB",
    "team": "PHI",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Oblique"
   },
   {
@@ -799,7 +610,7 @@
    "name": "Marlin Klein",
    "pos": "TE",
    "team": "HOU",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Concussion"
   },
   {
@@ -880,7 +691,7 @@
    "name": "Kedon Slovis",
    "pos": "QB",
    "team": "ARI",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Abdomen"
   },
   {
@@ -907,8 +718,8 @@
    "name": "J.J. McCarthy",
    "pos": "QB",
    "team": "NYG",
-   "status": "Questionable",
-   "part": "Hand"
+   "status": "Out",
+   "part": "Thumb"
   },
   {
    "id": "",
@@ -918,6 +729,15 @@
    "team": "KC",
    "status": "IR",
    "part": "Knee"
+  },
+  {
+   "id": "",
+   "sleeper_id": "10219",
+   "name": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "team": "JAX",
+   "status": "Questionable",
+   "part": "Neck"
   },
   {
    "id": "",
@@ -936,15 +756,6 @@
    "team": "BUF",
    "status": "Questionable",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "12775",
-   "name": "Max Brosmer",
-   "pos": "QB",
-   "team": "MIN",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -970,7 +781,7 @@
    "name": "Carnell Tate",
    "pos": "WR",
    "team": "TEN",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Ankle"
   },
   {
@@ -988,17 +799,8 @@
    "name": "Bijan Robinson",
    "pos": "RB",
    "team": "ATL",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "8002",
-   "name": "Shane Buechele",
-   "pos": "QB",
-   "team": "IND",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -1006,7 +808,7 @@
    "name": "Drake London",
    "pos": "WR",
    "team": "ATL",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Concussion"
   },
   {
@@ -1020,21 +822,12 @@
   },
   {
    "id": "",
-   "sleeper_id": "12715",
-   "name": "Thomas Fidone II",
-   "pos": "TE",
-   "team": "NYG",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "9229",
-   "name": "Anthony Richardson Sr.",
-   "pos": "QB",
-   "team": "IND",
+   "sleeper_id": "11624",
+   "name": "Xavier Worthy",
+   "pos": "WR",
+   "team": "KC",
    "status": "Questionable",
-   "part": "Arm"
+   "part": "Shoulder"
   },
   {
    "id": "",
@@ -1105,7 +898,7 @@
    "name": "Darnell Mooney",
    "pos": "WR",
    "team": "NYG",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Knee"
   },
   {
@@ -1116,15 +909,6 @@
    "team": "NO",
    "status": "IR",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "12477",
-   "name": "Kurtis Rourke",
-   "pos": "QB",
-   "team": "SF",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -1164,39 +948,12 @@
   },
   {
    "id": "",
-   "sleeper_id": "13275",
-   "name": "Ty Simpson",
-   "pos": "QB",
-   "team": "LAR",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "8423",
    "name": "Brittain Brown",
    "pos": "RB",
    "team": "CHI",
    "status": "IR",
    "part": "Undisclosed"
-  },
-  {
-   "id": "",
-   "sleeper_id": "12541",
-   "name": "Dont'e Thornton Jr.",
-   "pos": "WR",
-   "team": "LV",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13420",
-   "name": "Bryce Lance",
-   "pos": "WR",
-   "team": "NO",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "",
@@ -1227,15 +984,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "12538",
-   "name": "Brady Cook",
-   "pos": "QB",
-   "team": "MIA",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "13726",
    "name": "Camden Brown",
    "pos": "WR",
@@ -1260,6 +1008,15 @@
    "team": "CHI",
    "status": "IR",
    "part": "Knee"
+  },
+  {
+   "id": "00-0031588",
+   "sleeper_id": "2449",
+   "name": "Stefon Diggs",
+   "pos": "WR",
+   "team": "WAS",
+   "status": "Questionable",
+   "part": "Illness"
   },
   {
    "id": "",
@@ -1339,7 +1096,7 @@
    "name": "Barion Brown",
    "pos": "WR",
    "team": "NO",
-   "status": "Out",
+   "status": "Doubtful",
    "part": "Knee"
   },
   {
@@ -1366,26 +1123,8 @@
    "name": "Darius Cooper",
    "pos": "WR",
    "team": "PHI",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Knee"
-  },
-  {
-   "id": "",
-   "sleeper_id": "8219",
-   "name": "Jelani Woods",
-   "pos": "TE",
-   "team": "NYJ",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13577",
-   "name": "Dallen Bentley",
-   "pos": "TE",
-   "team": "DEN",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "00-0035659",
@@ -1429,8 +1168,8 @@
    "name": "Ian Thomas",
    "pos": "TE",
    "team": "LV",
-   "status": "Out",
-   "part": "Head"
+   "status": "Questionable",
+   "part": "Concussion"
   },
   {
    "id": "",
@@ -1451,15 +1190,6 @@
    "part": "Hamstring"
   },
   {
-   "id": "00-0032950",
-   "sleeper_id": "3161",
-   "name": "Carson Wentz",
-   "pos": "QB",
-   "team": "MIN",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "",
    "sleeper_id": "12705",
    "name": "Graham Mertz",
@@ -1474,7 +1204,7 @@
    "name": "Pat Freiermuth",
    "pos": "TE",
    "team": "PIT",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Knee"
   },
   {
@@ -1492,7 +1222,7 @@
    "name": "Malik Willis",
    "pos": "QB",
    "team": "MIA",
-   "status": "Out",
+   "status": "IR",
    "part": "Abdomen"
   },
   {
@@ -1524,24 +1254,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "9224",
-   "name": "Chase Brown",
-   "pos": "RB",
-   "team": "CIN",
-   "status": "Out",
-   "part": "Ankle"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13477",
-   "name": "Colbie Young",
-   "pos": "WR",
-   "team": "CIN",
-   "status": "Out",
-   "part": "Ribs"
-  },
-  {
-   "id": "",
    "sleeper_id": "12521",
    "name": "Elijah Arroyo",
    "pos": "TE",
@@ -1557,24 +1269,6 @@
    "team": "HOU",
    "status": "IR",
    "part": "Knee - ACL"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13404",
-   "name": "Garrett Nussmeier",
-   "pos": "QB",
-   "team": "KC",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "00-0032392",
-   "sleeper_id": "3202",
-   "name": "Austin Hooper",
-   "pos": "TE",
-   "team": "ATL",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "00-0034798",
@@ -1596,21 +1290,21 @@
   },
   {
    "id": "",
-   "sleeper_id": "12503",
-   "name": "Isaiah Bond",
-   "pos": "WR",
-   "team": "CLE",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "13305",
    "name": "Mike Washington Jr.",
    "pos": "RB",
    "team": "LV",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Concussion"
+  },
+  {
+   "id": "",
+   "sleeper_id": "12357",
+   "name": "David Martin-Robinson",
+   "pos": "TE",
+   "team": "TEN",
+   "status": "IR",
+   "part": "Undisclosed"
   },
   {
    "id": "",
@@ -1627,7 +1321,7 @@
    "name": "Brandon Aiyuk",
    "pos": "WR",
    "team": "WAS",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Lower Body"
   },
   {
@@ -1636,17 +1330,8 @@
    "name": "LeQuint Allen Jr.",
    "pos": "RB",
    "team": "JAX",
-   "status": "Out",
-   "part": "Shoulder"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13346",
-   "name": "Denzel Boston",
-   "pos": "WR",
-   "team": "CLE",
    "status": "Questionable",
-   "part": "Abdomen"
+   "part": "Shoulder"
   },
   {
    "id": "",
@@ -1668,20 +1353,11 @@
   },
   {
    "id": "",
-   "sleeper_id": "13402",
-   "name": "Skyler Bell",
-   "pos": "WR",
-   "team": "BUF",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "9482",
    "name": "Michael Mayer",
    "pos": "TE",
    "team": "LV",
-   "status": "Out",
+   "status": "IR",
    "part": "Knee"
   },
   {
@@ -1708,7 +1384,7 @@
    "name": "Jalen Reagor",
    "pos": "WR",
    "team": "MIA",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Groin"
   },
   {
@@ -1744,7 +1420,7 @@
    "name": "Tank Dell",
    "pos": "WR",
    "team": "HOU",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Abdomen"
   },
   {
@@ -1766,30 +1442,12 @@
    "part": "Knee - ACL"
   },
   {
-   "id": "00-0033319",
-   "sleeper_id": "4464",
-   "name": "Nick Mullens",
-   "pos": "QB",
-   "team": "SEA",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13011",
-   "name": "Brennan Presley",
-   "pos": "WR",
-   "team": "LAR",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
    "id": "00-0031610",
    "sleeper_id": "2505",
    "name": "Darren Waller",
    "pos": "TE",
    "team": "CAR",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Knee"
   },
   {
@@ -1812,24 +1470,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "13306",
-   "name": "Taylen Green",
-   "pos": "QB",
-   "team": "CLE",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
-   "sleeper_id": "11911",
-   "name": "Jeshaun Jones",
-   "pos": "WR",
-   "team": "MIN",
-   "status": "Out",
-   "part": "Coach's Decision"
-  },
-  {
-   "id": "",
    "sleeper_id": "13435",
    "name": "Joe Royer",
    "pos": "TE",
@@ -1843,17 +1483,8 @@
    "name": "Zach Charbonnet",
    "pos": "RB",
    "team": "SEA",
-   "status": "Out",
+   "status": "Questionable",
    "part": "Concussion"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13491",
-   "name": "Kaden Wetjen",
-   "pos": "WR",
-   "team": "PIT",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "00-0035544",
@@ -1863,15 +1494,6 @@
    "team": "DET",
    "status": "IR",
    "part": "Knee - MCL"
-  },
-  {
-   "id": "",
-   "sleeper_id": "13602",
-   "name": "Jack Strand",
-   "pos": "QB",
-   "team": "ATL",
-   "status": "Out",
-   "part": "Coach's Decision"
   },
   {
    "id": "00-0034613",

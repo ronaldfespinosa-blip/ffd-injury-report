@@ -9,6 +9,27 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
+   "name": "TreVeyon Henderson",
+   "team": "NE",
+   "check": "ir_longer_than_typical",
+   "detail": "Illness usually 0\u20131 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Tyler Shough",
+   "team": "NO",
+   "check": "ir_longer_than_typical",
+   "detail": "Shoulder usually 0\u20132 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "De'Zhaun Stribling",
+   "team": "SF",
+   "check": "ir_longer_than_typical",
+   "detail": "Ankle usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
    "name": "Lamar Jackson",
    "team": "BAL",
    "check": "ir_longer_than_typical",
@@ -93,22 +114,8 @@
    "action": "note reworded to say the IR stint is longer than typical"
   },
   {
-   "name": "TreVeyon Henderson",
-   "team": "NE",
-   "check": "ir_longer_than_typical",
-   "detail": "Illness usually 0\u20131 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
    "name": "Terrance Ferguson",
    "team": "LA",
-   "check": "ir_longer_than_typical",
-   "detail": "Ankle usually 0\u20133 games",
-   "action": "note reworded to say the IR stint is longer than typical"
-  },
-  {
-   "name": "De'Zhaun Stribling",
-   "team": "SF",
    "check": "ir_longer_than_typical",
    "detail": "Ankle usually 0\u20133 games",
    "action": "note reworded to say the IR stint is longer than typical"

@@ -1,5 +1,5 @@
 {
- "fetched_et": "2026-12-30T09:18",
+ "fetched_et": "2026-12-31T09:28",
  "players": [
   {
    "id": "",
@@ -38,6 +38,15 @@
    "part": "Undisclosed"
   },
   {
+   "id": "",
+   "sleeper_id": "7553",
+   "name": "Kyle Pitts Sr.",
+   "pos": "TE",
+   "team": "ATL",
+   "status": "Questionable",
+   "part": "Foot"
+  },
+  {
    "id": "00-0033217",
    "sleeper_id": "4054",
    "name": "Mo Alie-Cox",
@@ -72,6 +81,15 @@
    "team": "ATL",
    "status": "IR",
    "part": "Undisclosed"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11579",
+   "name": "Audric Estime",
+   "pos": "RB",
+   "team": "NO",
+   "status": "Questionable",
+   "part": "Illness"
   },
   {
    "id": "",
@@ -218,6 +236,15 @@
    "part": "Knee - ACL"
   },
   {
+   "id": "00-0035689",
+   "sleeper_id": "5906",
+   "name": "Dawson Knox",
+   "pos": "TE",
+   "team": "BUF",
+   "status": "Questionable",
+   "part": "Knee"
+  },
+  {
    "id": "",
    "sleeper_id": "10220",
    "name": "Will Mallory",
@@ -225,15 +252,6 @@
    "team": "IND",
    "status": "IR",
    "part": "Hamstring"
-  },
-  {
-   "id": "",
-   "sleeper_id": "8205",
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "team": "DET",
-   "status": "Questionable",
-   "part": "Ankle"
   },
   {
    "id": "",
@@ -367,7 +385,7 @@
    "name": "Tyler Shough",
    "pos": "QB",
    "team": "NO",
-   "status": "Out",
+   "status": "IR",
    "part": "Shoulder - AC Joint"
   },
   {
@@ -486,6 +504,15 @@
    "team": "GB",
    "status": "IR",
    "part": "Knee - MCL"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13299",
+   "name": "Nate Boerkircher",
+   "pos": "TE",
+   "team": "JAX",
+   "status": "Questionable",
+   "part": "Illness"
   },
   {
    "id": "",
@@ -669,6 +696,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "8130",
+   "name": "Trey McBride",
+   "pos": "TE",
+   "team": "ARI",
+   "status": "Questionable",
+   "part": "Knee"
+  },
+  {
+   "id": "",
    "sleeper_id": "13286",
    "name": "Jadarian Price",
    "pos": "RB",
@@ -732,12 +768,12 @@
   },
   {
    "id": "",
-   "sleeper_id": "10219",
-   "name": "Chris Rodriguez Jr.",
-   "pos": "RB",
-   "team": "JAX",
-   "status": "Questionable",
-   "part": "Neck"
+   "sleeper_id": "10225",
+   "name": "Jonathan Mingo",
+   "pos": "WR",
+   "team": "DAL",
+   "status": "Out",
+   "part": "Ankle"
   },
   {
    "id": "",
@@ -756,6 +792,24 @@
    "team": "BUF",
    "status": "Questionable",
    "part": "Knee"
+  },
+  {
+   "id": "",
+   "sleeper_id": "12495",
+   "name": "Ollie Gordon II",
+   "pos": "RB",
+   "team": "MIA",
+   "status": "Questionable",
+   "part": "Ankle"
+  },
+  {
+   "id": "00-0033757",
+   "sleeper_id": "4602",
+   "name": "Robert Tonyan",
+   "pos": "TE",
+   "team": "PIT",
+   "status": "Questionable",
+   "part": "Hip"
   },
   {
    "id": "",
@@ -795,10 +849,28 @@
   },
   {
    "id": "",
-   "sleeper_id": "9509",
-   "name": "Bijan Robinson",
+   "sleeper_id": "7525",
+   "name": "DeVonta Smith",
+   "pos": "WR",
+   "team": "PHI",
+   "status": "Questionable",
+   "part": "Calf"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11292",
+   "name": "Tommy DeVito",
+   "pos": "QB",
+   "team": "NE",
+   "status": "Questionable",
+   "part": "Chest"
+  },
+  {
+   "id": "",
+   "sleeper_id": "8207",
+   "name": "Tyler Goodson",
    "pos": "RB",
-   "team": "ATL",
+   "team": "DAL",
    "status": "Questionable",
    "part": "Knee"
   },
@@ -858,15 +930,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "9221",
-   "name": "Jahmyr Gibbs",
-   "pos": "RB",
-   "team": "DET",
-   "status": "Questionable",
-   "part": "Hip"
-  },
-  {
-   "id": "",
    "sleeper_id": "7610",
    "name": "Trey Lance",
    "pos": "QB",
@@ -891,15 +954,6 @@
    "team": "CAR",
    "status": "IR",
    "part": "Wrist"
-  },
-  {
-   "id": "",
-   "sleeper_id": "7090",
-   "name": "Darnell Mooney",
-   "pos": "WR",
-   "team": "NYG",
-   "status": "Questionable",
-   "part": "Knee"
   },
   {
    "id": "",
@@ -972,15 +1026,6 @@
    "team": "GB",
    "status": "PUP",
    "part": "Undisclosed"
-  },
-  {
-   "id": "00-0033526",
-   "sleeper_id": "4147",
-   "name": "Samaje Perine",
-   "pos": "RB",
-   "team": "CIN",
-   "status": "Questionable",
-   "part": "Knee"
   },
   {
    "id": "",
@@ -1096,7 +1141,7 @@
    "name": "Barion Brown",
    "pos": "WR",
    "team": "NO",
-   "status": "Doubtful",
+   "status": "Questionable",
    "part": "Knee"
   },
   {
@@ -1155,6 +1200,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "6931",
+   "name": "DeeJay Dallas",
+   "pos": "RB",
+   "team": "MIN",
+   "status": "Questionable",
+   "part": "Chest"
+  },
+  {
+   "id": "",
    "sleeper_id": "11623",
    "name": "Jordan Whittington",
    "pos": "WR",
@@ -1191,6 +1245,15 @@
   },
   {
    "id": "",
+   "sleeper_id": "7611",
+   "name": "Rhamondre Stevenson",
+   "pos": "RB",
+   "team": "NE",
+   "status": "Questionable",
+   "part": "Knee"
+  },
+  {
+   "id": "",
    "sleeper_id": "12705",
    "name": "Graham Mertz",
    "pos": "QB",
@@ -1224,6 +1287,15 @@
    "team": "MIA",
    "status": "IR",
    "part": "Abdomen"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11729",
+   "name": "Sione Vaki",
+   "pos": "RB",
+   "team": "DET",
+   "status": "Questionable",
+   "part": "Ribs"
   },
   {
    "id": "",
@@ -1317,15 +1389,6 @@
   },
   {
    "id": "",
-   "sleeper_id": "6803",
-   "name": "Brandon Aiyuk",
-   "pos": "WR",
-   "team": "WAS",
-   "status": "Questionable",
-   "part": "Lower Body"
-  },
-  {
-   "id": "",
    "sleeper_id": "12544",
    "name": "LeQuint Allen Jr.",
    "pos": "RB",
@@ -1404,6 +1467,15 @@
    "team": "DAL",
    "status": "Out",
    "part": "Ankle"
+  },
+  {
+   "id": "",
+   "sleeper_id": "11435",
+   "name": "Emanuel Wilson",
+   "pos": "RB",
+   "team": "SEA",
+   "status": "Questionable",
+   "part": "Shoulder"
   },
   {
    "id": "00-0034771",
@@ -1494,6 +1566,15 @@
    "team": "DET",
    "status": "IR",
    "part": "Knee - MCL"
+  },
+  {
+   "id": "",
+   "sleeper_id": "13322",
+   "name": "Sam Roush",
+   "pos": "TE",
+   "team": "CHI",
+   "status": "Questionable",
+   "part": "Abdomen"
   },
   {
    "id": "00-0034613",

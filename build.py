@@ -14,11 +14,19 @@ Also reads data/return-timelines.json (typical games missed + re-injury risk,
 editable by hand) and keeps data/practice-log.json (each day's practice status,
 so the page can show a Wed/Thu/Fri trail).
 """
-import csv, io, json, re, sys, unicodedata, urllib.request
+import csv, http.client, io, json, re, sys, time, unicodedata, urllib.error, urllib.request
 from datetime import datetime, timezone, timedelta, date
 from zoneinfo import ZoneInfo
 
-SEASON = datetime.now(timezone.utc).year
+
+
+def nfl_season(now):
+    """The NFL season a date belongs to. January and February games belong to the previous year's
+    season, and the new season's injury file doesn't exist until September."""
+    return now.year if now.month >= 9 else now.year - 1
+
+
+SEASON = nfl_season(datetime.now(timezone.utc))
 NFLVERSE = "https://github.com/nflverse/nflverse-data/releases/download"
 URLS = {
     "injuries": f"{NFLVERSE}/injuries/injuries_{SEASON}.csv",
@@ -66,10 +74,23 @@ PRACTICE_CODES = {
 }
 
 
+RETRY_WAITS = (10, 30, 60, 120)   # seconds between tries when a data source is briefly down
+
+
 def fetch_csv(url):
+    """Download a CSV, retrying short outages (429/5xx, dropped connections). A 404 fails right away."""
     req = urllib.request.Request(url, headers={"User-Agent": "ffd-injury-report"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        return list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return list(csv.DictReader(io.StringIO(r.read().decode("utf-8"))))
+        except (OSError, http.client.HTTPException) as err:   # URLError, HTTPError and timeouts are OSErrors
+            if isinstance(err, urllib.error.HTTPError) and err.code != 429 and err.code < 500:
+                raise
+            if wait is None:
+                raise
+            print(f"{url} failed ({err}); trying again in {wait}s.")
+            time.sleep(wait)
 
 
 def fetch_doc_top200():

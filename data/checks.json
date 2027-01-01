@@ -2,6 +2,13 @@
  "week": 17,
  "checks": [
   {
+   "name": "Jalen Hurts",
+   "team": "PHI",
+   "check": "override_expired",
+   "detail": "expired 2026-12-31",
+   "action": "ignored; delete or extend it"
+  },
+  {
    "name": "Davante Adams",
    "team": "LA",
    "check": "ir_longer_than_typical",
@@ -21,6 +28,13 @@
    "check": "ir_longer_than_typical",
    "detail": "Shoulder usually 0\u20132 games",
    "action": "note reworded to say the IR stint is longer than typical"
+  },
+  {
+   "name": "Christian McCaffrey",
+   "team": "SF",
+   "check": "unmatched_label",
+   "detail": "kidney",
+   "action": "generic note; add it to return-timelines.json"
   },
   {
    "name": "De'Zhaun Stribling",
@@ -60,9 +74,9 @@
   {
    "name": "Jalen Hurts",
    "team": "PHI",
-   "check": "override",
-   "detail": "Official label says calf; it's a blood clot in the calf, not a strain",
-   "action": "hand correction applied"
+   "check": "ir_longer_than_typical",
+   "detail": "Calf usually 0\u20133 games",
+   "action": "note reworded to say the IR stint is longer than typical"
   },
   {
    "name": "Kenny Gainwell",
